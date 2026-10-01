@@ -1,0 +1,5885 @@
+[
+ {
+  "family": "relational",
+  "name": "rel-paris-tower",
+  "x": "the Eiffel Tower",
+  "z1": "Paris",
+  "z2": "France",
+  "y": "French",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Eiffel Tower is located is",
+   "2": "The main language of the country that contains Paris is",
+   "1": "The main language of France is"
+  },
+  "hops": [
+   [
+    "The city where the Eiffel Tower is located is",
+    "Paris"
+   ],
+   [
+    "The country that contains Paris is",
+    "France"
+   ],
+   [
+    "The main language of France is",
+    "French"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-paris-louvre",
+  "x": "the Louvre",
+  "z1": "Paris",
+  "z2": "France",
+  "y": "French",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Louvre is located is",
+   "2": "The main language of the country that contains Paris is",
+   "1": "The main language of France is"
+  },
+  "hops": [
+   [
+    "The city where the Louvre is located is",
+    "Paris"
+   ],
+   [
+    "The country that contains Paris is",
+    "France"
+   ],
+   [
+    "The main language of France is",
+    "French"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-rome-colosseum",
+  "x": "the Colosseum",
+  "z1": "Rome",
+  "z2": "Italy",
+  "y": "Italian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Colosseum is located is",
+   "2": "The main language of the country that contains Rome is",
+   "1": "The main language of Italy is"
+  },
+  "hops": [
+   [
+    "The city where the Colosseum is located is",
+    "Rome"
+   ],
+   [
+    "The country that contains Rome is",
+    "Italy"
+   ],
+   [
+    "The main language of Italy is",
+    "Italian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-rome-fountain",
+  "x": "the Trevi Fountain",
+  "z1": "Rome",
+  "z2": "Italy",
+  "y": "Italian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Trevi Fountain is located is",
+   "2": "The main language of the country that contains Rome is",
+   "1": "The main language of Italy is"
+  },
+  "hops": [
+   [
+    "The city where the Trevi Fountain is located is",
+    "Rome"
+   ],
+   [
+    "The country that contains Rome is",
+    "Italy"
+   ],
+   [
+    "The main language of Italy is",
+    "Italian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-venice-bridge",
+  "x": "the Rialto Bridge",
+  "z1": "Venice",
+  "z2": "Italy",
+  "y": "Italian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Rialto Bridge is located is",
+   "2": "The main language of the country that contains Venice is",
+   "1": "The main language of Italy is"
+  },
+  "hops": [
+   [
+    "The city where the Rialto Bridge is located is",
+    "Venice"
+   ],
+   [
+    "The country that contains Venice is",
+    "Italy"
+   ],
+   [
+    "The main language of Italy is",
+    "Italian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-berlin-gate",
+  "x": "the Brandenburg Gate",
+  "z1": "Berlin",
+  "z2": "Germany",
+  "y": "German",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Brandenburg Gate is located is",
+   "2": "The main language of the country that contains Berlin is",
+   "1": "The main language of Germany is"
+  },
+  "hops": [
+   [
+    "The city where the Brandenburg Gate is located is",
+    "Berlin"
+   ],
+   [
+    "The country that contains Berlin is",
+    "Germany"
+   ],
+   [
+    "The main language of Germany is",
+    "German"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-vienna-palace",
+  "x": "Schönbrunn Palace",
+  "z1": "Vienna",
+  "z2": "Austria",
+  "y": "German",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Schönbrunn Palace is located is",
+   "2": "The main language of the country that contains Vienna is",
+   "1": "The main language of Austria is"
+  },
+  "hops": [
+   [
+    "The city where Schönbrunn Palace is located is",
+    "Vienna"
+   ],
+   [
+    "The country that contains Vienna is",
+    "Austria"
+   ],
+   [
+    "The main language of Austria is",
+    "German"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-athens-acropolis",
+  "x": "the Acropolis",
+  "z1": "Athens",
+  "z2": "Greece",
+  "y": "Greek",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Acropolis is located is",
+   "2": "The main language of the country that contains Athens is",
+   "1": "The main language of Greece is"
+  },
+  "hops": [
+   [
+    "The city where the Acropolis is located is",
+    "Athens"
+   ],
+   [
+    "The country that contains Athens is",
+    "Greece"
+   ],
+   [
+    "The main language of Greece is",
+    "Greek"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-athens-parthenon",
+  "x": "the Parthenon",
+  "z1": "Athens",
+  "z2": "Greece",
+  "y": "Greek",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Parthenon is located is",
+   "2": "The main language of the country that contains Athens is",
+   "1": "The main language of Greece is"
+  },
+  "hops": [
+   [
+    "The city where the Parthenon is located is",
+    "Athens"
+   ],
+   [
+    "The country that contains Athens is",
+    "Greece"
+   ],
+   [
+    "The main language of Greece is",
+    "Greek"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-moscow-kremlin",
+  "x": "the Kremlin",
+  "z1": "Moscow",
+  "z2": "Russia",
+  "y": "Russian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Kremlin is located is",
+   "2": "The main language of the country that contains Moscow is",
+   "1": "The main language of Russia is"
+  },
+  "hops": [
+   [
+    "The city where the Kremlin is located is",
+    "Moscow"
+   ],
+   [
+    "The country that contains Moscow is",
+    "Russia"
+   ],
+   [
+    "The main language of Russia is",
+    "Russian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-moscow-square",
+  "x": "Red Square",
+  "z1": "Moscow",
+  "z2": "Russia",
+  "y": "Russian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Red Square is located is",
+   "2": "The main language of the country that contains Moscow is",
+   "1": "The main language of Russia is"
+  },
+  "hops": [
+   [
+    "The city where Red Square is located is",
+    "Moscow"
+   ],
+   [
+    "The country that contains Moscow is",
+    "Russia"
+   ],
+   [
+    "The main language of Russia is",
+    "Russian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-beijing-city",
+  "x": "the Forbidden City",
+  "z1": "Beijing",
+  "z2": "China",
+  "y": "Chinese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Forbidden City is located is",
+   "2": "The main language of the country that contains Beijing is",
+   "1": "The main language of China is"
+  },
+  "hops": [
+   [
+    "The city where the Forbidden City is located is",
+    "Beijing"
+   ],
+   [
+    "The country that contains Beijing is",
+    "China"
+   ],
+   [
+    "The main language of China is",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-beijing-square",
+  "x": "Tiananmen Square",
+  "z1": "Beijing",
+  "z2": "China",
+  "y": "Chinese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Tiananmen Square is located is",
+   "2": "The main language of the country that contains Beijing is",
+   "1": "The main language of China is"
+  },
+  "hops": [
+   [
+    "The city where Tiananmen Square is located is",
+    "Beijing"
+   ],
+   [
+    "The country that contains Beijing is",
+    "China"
+   ],
+   [
+    "The main language of China is",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-shanghai-tower",
+  "x": "the Oriental Pearl Tower",
+  "z1": "Shanghai",
+  "z2": "China",
+  "y": "Chinese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Oriental Pearl Tower is located is",
+   "2": "The main language of the country that contains Shanghai is",
+   "1": "The main language of China is"
+  },
+  "hops": [
+   [
+    "The city where the Oriental Pearl Tower is located is",
+    "Shanghai"
+   ],
+   [
+    "The country that contains Shanghai is",
+    "China"
+   ],
+   [
+    "The main language of China is",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-rio-redeemer",
+  "x": "Christ the Redeemer",
+  "z1": "Rio",
+  "z2": "Brazil",
+  "y": "Portuguese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Christ the Redeemer is located is",
+   "2": "The main language of the country that contains Rio is",
+   "1": "The main language of Brazil is"
+  },
+  "hops": [
+   [
+    "The city where Christ the Redeemer is located is",
+    "Rio"
+   ],
+   [
+    "The country that contains Rio is",
+    "Brazil"
+   ],
+   [
+    "The main language of Brazil is",
+    "Portuguese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-kyoto-shrine",
+  "x": "the Fushimi Inari shrine",
+  "z1": "Kyoto",
+  "z2": "Japan",
+  "y": "Japanese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Fushimi Inari shrine is located is",
+   "2": "The main language of the country that contains Kyoto is",
+   "1": "The main language of Japan is"
+  },
+  "hops": [
+   [
+    "The city where the Fushimi Inari shrine is located is",
+    "Kyoto"
+   ],
+   [
+    "The country that contains Kyoto is",
+    "Japan"
+   ],
+   [
+    "The main language of Japan is",
+    "Japanese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-istanbul-sophia",
+  "x": "the Hagia Sophia",
+  "z1": "Istanbul",
+  "z2": "Turkey",
+  "y": "Turkish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Hagia Sophia is located is",
+   "2": "The main language of the country that contains Istanbul is",
+   "1": "The main language of Turkey is"
+  },
+  "hops": [
+   [
+    "The city where the Hagia Sophia is located is",
+    "Istanbul"
+   ],
+   [
+    "The country that contains Istanbul is",
+    "Turkey"
+   ],
+   [
+    "The main language of Turkey is",
+    "Turkish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-istanbul-mosque",
+  "x": "the Blue Mosque",
+  "z1": "Istanbul",
+  "z2": "Turkey",
+  "y": "Turkish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Blue Mosque is located is",
+   "2": "The main language of the country that contains Istanbul is",
+   "1": "The main language of Turkey is"
+  },
+  "hops": [
+   [
+    "The city where the Blue Mosque is located is",
+    "Istanbul"
+   ],
+   [
+    "The country that contains Istanbul is",
+    "Turkey"
+   ],
+   [
+    "The main language of Turkey is",
+    "Turkish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-seattle-needle",
+  "x": "the Space Needle",
+  "z1": "Seattle",
+  "z2": "America",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Space Needle is located is",
+   "2": "The main language of the country that contains Seattle is",
+   "1": "The main language of America is"
+  },
+  "hops": [
+   [
+    "The city where the Space Needle is located is",
+    "Seattle"
+   ],
+   [
+    "The country that contains Seattle is",
+    "America"
+   ],
+   [
+    "The main language of America is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-chicago-gate",
+  "x": "Cloud Gate",
+  "z1": "Chicago",
+  "z2": "America",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Cloud Gate is located is",
+   "2": "The main language of the country that contains Chicago is",
+   "1": "The main language of America is"
+  },
+  "hops": [
+   [
+    "The city where Cloud Gate is located is",
+    "Chicago"
+   ],
+   [
+    "The country that contains Chicago is",
+    "America"
+   ],
+   [
+    "The main language of America is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-copenhagen-statue",
+  "x": "the Little Mermaid statue",
+  "z1": "Copenhagen",
+  "z2": "Denmark",
+  "y": "Danish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Little Mermaid statue is located is",
+   "2": "The main language of the country that contains Copenhagen is",
+   "1": "The main language of Denmark is"
+  },
+  "hops": [
+   [
+    "The city where the Little Mermaid statue is located is",
+    "Copenhagen"
+   ],
+   [
+    "The country that contains Copenhagen is",
+    "Denmark"
+   ],
+   [
+    "The main language of Denmark is",
+    "Danish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-copenhagen-gardens",
+  "x": "Tivoli Gardens",
+  "z1": "Copenhagen",
+  "z2": "Denmark",
+  "y": "Danish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Tivoli Gardens is located is",
+   "2": "The main language of the country that contains Copenhagen is",
+   "1": "The main language of Denmark is"
+  },
+  "hops": [
+   [
+    "The city where Tivoli Gardens is located is",
+    "Copenhagen"
+   ],
+   [
+    "The country that contains Copenhagen is",
+    "Denmark"
+   ],
+   [
+    "The main language of Denmark is",
+    "Danish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-amsterdam-rijksmuseum",
+  "x": "the Rijksmuseum",
+  "z1": "Amsterdam",
+  "z2": "Netherlands",
+  "y": "Dutch",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Rijksmuseum is located is",
+   "2": "The main language of the country that contains Amsterdam is",
+   "1": "The main language of Netherlands is"
+  },
+  "hops": [
+   [
+    "The city where the Rijksmuseum is located is",
+    "Amsterdam"
+   ],
+   [
+    "The country that contains Amsterdam is",
+    "Netherlands"
+   ],
+   [
+    "The main language of Netherlands is",
+    "Dutch"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-amsterdam-house",
+  "x": "the Anne Frank House",
+  "z1": "Amsterdam",
+  "z2": "Netherlands",
+  "y": "Dutch",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Anne Frank House is located is",
+   "2": "The main language of the country that contains Amsterdam is",
+   "1": "The main language of Netherlands is"
+  },
+  "hops": [
+   [
+    "The city where the Anne Frank House is located is",
+    "Amsterdam"
+   ],
+   [
+    "The country that contains Amsterdam is",
+    "Netherlands"
+   ],
+   [
+    "The main language of Netherlands is",
+    "Dutch"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-madrid-museum",
+  "x": "the Prado Museum",
+  "z1": "Madrid",
+  "z2": "Spain",
+  "y": "Spanish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Prado Museum is located is",
+   "2": "The main language of the country that contains Madrid is",
+   "1": "The main language of Spain is"
+  },
+  "hops": [
+   [
+    "The city where the Prado Museum is located is",
+    "Madrid"
+   ],
+   [
+    "The country that contains Madrid is",
+    "Spain"
+   ],
+   [
+    "The main language of Spain is",
+    "Spanish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-dubai-khalifa",
+  "x": "the Burj Khalifa",
+  "z1": "Dubai",
+  "z2": "Emirates",
+  "y": "Arabic",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Burj Khalifa is located is",
+   "2": "The main language of the country that contains Dubai is",
+   "1": "The main language of Emirates is"
+  },
+  "hops": [
+   [
+    "The city where the Burj Khalifa is located is",
+    "Dubai"
+   ],
+   [
+    "The country that contains Dubai is",
+    "Emirates"
+   ],
+   [
+    "The main language of Emirates is",
+    "Arabic"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-seoul-palace",
+  "x": "Gyeongbokgung Palace",
+  "z1": "Seoul",
+  "z2": "Korea",
+  "y": "Korean",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Gyeongbokgung Palace is located is",
+   "2": "The main language of the country that contains Seoul is",
+   "1": "The main language of Korea is"
+  },
+  "hops": [
+   [
+    "The city where Gyeongbokgung Palace is located is",
+    "Seoul"
+   ],
+   [
+    "The country that contains Seoul is",
+    "Korea"
+   ],
+   [
+    "The main language of Korea is",
+    "Korean"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-bangkok-arun",
+  "x": "Wat Arun",
+  "z1": "Bangkok",
+  "z2": "Thailand",
+  "y": "Thai",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Wat Arun is located is",
+   "2": "The main language of the country that contains Bangkok is",
+   "1": "The main language of Thailand is"
+  },
+  "hops": [
+   [
+    "The city where Wat Arun is located is",
+    "Bangkok"
+   ],
+   [
+    "The country that contains Bangkok is",
+    "Thailand"
+   ],
+   [
+    "The main language of Thailand is",
+    "Thai"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-jerusalem-wall",
+  "x": "the Western Wall",
+  "z1": "Jerusalem",
+  "z2": "Israel",
+  "y": "Hebrew",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Western Wall is located is",
+   "2": "The main language of the country that contains Jerusalem is",
+   "1": "The main language of Israel is"
+  },
+  "hops": [
+   [
+    "The city where the Western Wall is located is",
+    "Jerusalem"
+   ],
+   [
+    "The country that contains Jerusalem is",
+    "Israel"
+   ],
+   [
+    "The main language of Israel is",
+    "Hebrew"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-stockholm-museum",
+  "x": "the Vasa Museum",
+  "z1": "Stockholm",
+  "z2": "Sweden",
+  "y": "Swedish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Vasa Museum is located is",
+   "2": "The main language of the country that contains Stockholm is",
+   "1": "The main language of Sweden is"
+  },
+  "hops": [
+   [
+    "The city where the Vasa Museum is located is",
+    "Stockholm"
+   ],
+   [
+    "The country that contains Stockholm is",
+    "Sweden"
+   ],
+   [
+    "The main language of Sweden is",
+    "Swedish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-ottawa-buildings",
+  "x": "the Parliament Hill buildings",
+  "z1": "Ottawa",
+  "z2": "Canada",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Parliament Hill buildings is located is",
+   "2": "The main language of the country that contains Ottawa is",
+   "1": "The main language of Canada is"
+  },
+  "hops": [
+   [
+    "The city where the Parliament Hill buildings is located is",
+    "Ottawa"
+   ],
+   [
+    "The country that contains Ottawa is",
+    "Canada"
+   ],
+   [
+    "The main language of Canada is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-lisbon-tower",
+  "x": "the Belém Tower",
+  "z1": "Lisbon",
+  "z2": "Portugal",
+  "y": "Portuguese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Belém Tower is located is",
+   "2": "The main language of the country that contains Lisbon is",
+   "1": "The main language of Portugal is"
+  },
+  "hops": [
+   [
+    "The city where the Belém Tower is located is",
+    "Lisbon"
+   ],
+   [
+    "The country that contains Lisbon is",
+    "Portugal"
+   ],
+   [
+    "The main language of Portugal is",
+    "Portuguese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-budapest-bridge",
+  "x": "the Chain Bridge",
+  "z1": "Budapest",
+  "z2": "Hungary",
+  "y": "Hungarian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Chain Bridge is located is",
+   "2": "The main language of the country that contains Budapest is",
+   "1": "The main language of Hungary is"
+  },
+  "hops": [
+   [
+    "The city where the Chain Bridge is located is",
+    "Budapest"
+   ],
+   [
+    "The country that contains Budapest is",
+    "Hungary"
+   ],
+   [
+    "The main language of Hungary is",
+    "Hungarian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-helsinki-church",
+  "x": "the Temppeliaukio Church",
+  "z1": "Helsinki",
+  "z2": "Finland",
+  "y": "Finnish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Temppeliaukio Church is located is",
+   "2": "The main language of the country that contains Helsinki is",
+   "1": "The main language of Finland is"
+  },
+  "hops": [
+   [
+    "The city where the Temppeliaukio Church is located is",
+    "Helsinki"
+   ],
+   [
+    "The country that contains Helsinki is",
+    "Finland"
+   ],
+   [
+    "The main language of Finland is",
+    "Finnish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-london-ben",
+  "x": "Big Ben",
+  "z1": "London",
+  "z2": "England",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Big Ben is located is",
+   "2": "The main language of the country that contains London is",
+   "1": "The main language of England is"
+  },
+  "hops": [
+   [
+    "The city where Big Ben is located is",
+    "London"
+   ],
+   [
+    "The country that contains London is",
+    "England"
+   ],
+   [
+    "The main language of England is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-london-palace",
+  "x": "Buckingham Palace",
+  "z1": "London",
+  "z2": "England",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Buckingham Palace is located is",
+   "2": "The main language of the country that contains London is",
+   "1": "The main language of England is"
+  },
+  "hops": [
+   [
+    "The city where Buckingham Palace is located is",
+    "London"
+   ],
+   [
+    "The country that contains London is",
+    "England"
+   ],
+   [
+    "The main language of England is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-barcelona-familia",
+  "x": "the Sagrada Familia",
+  "z1": "Barcelona",
+  "z2": "Spain",
+  "y": "Spanish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Sagrada Familia is located is",
+   "2": "The main language of the country that contains Barcelona is",
+   "1": "The main language of Spain is"
+  },
+  "hops": [
+   [
+    "The city where the Sagrada Familia is located is",
+    "Barcelona"
+   ],
+   [
+    "The country that contains Barcelona is",
+    "Spain"
+   ],
+   [
+    "The main language of Spain is",
+    "Spanish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-madrid-park",
+  "x": "the Retiro Park",
+  "z1": "Madrid",
+  "z2": "Spain",
+  "y": "Spanish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Retiro Park is located is",
+   "2": "The main language of the country that contains Madrid is",
+   "1": "The main language of Spain is"
+  },
+  "hops": [
+   [
+    "The city where the Retiro Park is located is",
+    "Madrid"
+   ],
+   [
+    "The country that contains Madrid is",
+    "Spain"
+   ],
+   [
+    "The main language of Spain is",
+    "Spanish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-berlin-building",
+  "x": "the Reichstag building",
+  "z1": "Berlin",
+  "z2": "Germany",
+  "y": "German",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Reichstag building is located is",
+   "2": "The main language of the country that contains Berlin is",
+   "1": "The main language of Germany is"
+  },
+  "hops": [
+   [
+    "The city where the Reichstag building is located is",
+    "Berlin"
+   ],
+   [
+    "The country that contains Berlin is",
+    "Germany"
+   ],
+   [
+    "The main language of Germany is",
+    "German"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-florence-gallery",
+  "x": "the Uffizi Gallery",
+  "z1": "Florence",
+  "z2": "Italy",
+  "y": "Italian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Uffizi Gallery is located is",
+   "2": "The main language of the country that contains Florence is",
+   "1": "The main language of Italy is"
+  },
+  "hops": [
+   [
+    "The city where the Uffizi Gallery is located is",
+    "Florence"
+   ],
+   [
+    "The country that contains Florence is",
+    "Italy"
+   ],
+   [
+    "The main language of Italy is",
+    "Italian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-venice-basilica",
+  "x": "St. Mark's Basilica",
+  "z1": "Venice",
+  "z2": "Italy",
+  "y": "Italian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where St. Mark's Basilica is located is",
+   "2": "The main language of the country that contains Venice is",
+   "1": "The main language of Italy is"
+  },
+  "hops": [
+   [
+    "The city where St. Mark's Basilica is located is",
+    "Venice"
+   ],
+   [
+    "The country that contains Venice is",
+    "Italy"
+   ],
+   [
+    "The main language of Italy is",
+    "Italian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-paris-cathedral",
+  "x": "Notre-Dame Cathedral",
+  "z1": "Paris",
+  "z2": "France",
+  "y": "French",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Notre-Dame Cathedral is located is",
+   "2": "The main language of the country that contains Paris is",
+   "1": "The main language of France is"
+  },
+  "hops": [
+   [
+    "The city where Notre-Dame Cathedral is located is",
+    "Paris"
+   ],
+   [
+    "The country that contains Paris is",
+    "France"
+   ],
+   [
+    "The main language of France is",
+    "French"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-paris-triomphe",
+  "x": "the Arc de Triomphe",
+  "z1": "Paris",
+  "z2": "France",
+  "y": "French",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Arc de Triomphe is located is",
+   "2": "The main language of the country that contains Paris is",
+   "1": "The main language of France is"
+  },
+  "hops": [
+   [
+    "The city where the Arc de Triomphe is located is",
+    "Paris"
+   ],
+   [
+    "The country that contains Paris is",
+    "France"
+   ],
+   [
+    "The main language of France is",
+    "French"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-moscow-theatre",
+  "x": "the Bolshoi Theatre",
+  "z1": "Moscow",
+  "z2": "Russia",
+  "y": "Russian",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Bolshoi Theatre is located is",
+   "2": "The main language of the country that contains Moscow is",
+   "1": "The main language of Russia is"
+  },
+  "hops": [
+   [
+    "The city where the Bolshoi Theatre is located is",
+    "Moscow"
+   ],
+   [
+    "The country that contains Moscow is",
+    "Russia"
+   ],
+   [
+    "The main language of Russia is",
+    "Russian"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-beijing-palace",
+  "x": "the Summer Palace",
+  "z1": "Beijing",
+  "z2": "China",
+  "y": "Chinese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Summer Palace is located is",
+   "2": "The main language of the country that contains Beijing is",
+   "1": "The main language of China is"
+  },
+  "hops": [
+   [
+    "The city where the Summer Palace is located is",
+    "Beijing"
+   ],
+   [
+    "The country that contains Beijing is",
+    "China"
+   ],
+   [
+    "The main language of China is",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-shanghai-waterfront",
+  "x": "the Bund waterfront",
+  "z1": "Shanghai",
+  "z2": "China",
+  "y": "Chinese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Bund waterfront is located is",
+   "2": "The main language of the country that contains Shanghai is",
+   "1": "The main language of China is"
+  },
+  "hops": [
+   [
+    "The city where the Bund waterfront is located is",
+    "Shanghai"
+   ],
+   [
+    "The country that contains Shanghai is",
+    "China"
+   ],
+   [
+    "The main language of China is",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-rio-mountain",
+  "x": "Sugarloaf Mountain",
+  "z1": "Rio",
+  "z2": "Brazil",
+  "y": "Portuguese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Sugarloaf Mountain is located is",
+   "2": "The main language of the country that contains Rio is",
+   "1": "The main language of Brazil is"
+  },
+  "hops": [
+   [
+    "The city where Sugarloaf Mountain is located is",
+    "Rio"
+   ],
+   [
+    "The country that contains Rio is",
+    "Brazil"
+   ],
+   [
+    "The main language of Brazil is",
+    "Portuguese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-rio-beach",
+  "x": "Copacabana beach",
+  "z1": "Rio",
+  "z2": "Brazil",
+  "y": "Portuguese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Copacabana beach is located is",
+   "2": "The main language of the country that contains Rio is",
+   "1": "The main language of Brazil is"
+  },
+  "hops": [
+   [
+    "The city where Copacabana beach is located is",
+    "Rio"
+   ],
+   [
+    "The country that contains Rio is",
+    "Brazil"
+   ],
+   [
+    "The main language of Brazil is",
+    "Portuguese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-tokyo-shrine",
+  "x": "the Meiji Shrine",
+  "z1": "Tokyo",
+  "z2": "Japan",
+  "y": "Japanese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Meiji Shrine is located is",
+   "2": "The main language of the country that contains Tokyo is",
+   "1": "The main language of Japan is"
+  },
+  "hops": [
+   [
+    "The city where the Meiji Shrine is located is",
+    "Tokyo"
+   ],
+   [
+    "The country that contains Tokyo is",
+    "Japan"
+   ],
+   [
+    "The main language of Japan is",
+    "Japanese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-kyoto-pavilion",
+  "x": "the Golden Pavilion",
+  "z1": "Kyoto",
+  "z2": "Japan",
+  "y": "Japanese",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Golden Pavilion is located is",
+   "2": "The main language of the country that contains Kyoto is",
+   "1": "The main language of Japan is"
+  },
+  "hops": [
+   [
+    "The city where the Golden Pavilion is located is",
+    "Kyoto"
+   ],
+   [
+    "The country that contains Kyoto is",
+    "Japan"
+   ],
+   [
+    "The main language of Japan is",
+    "Japanese"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-istanbul-palace",
+  "x": "the Topkapi Palace",
+  "z1": "Istanbul",
+  "z2": "Turkey",
+  "y": "Turkish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Topkapi Palace is located is",
+   "2": "The main language of the country that contains Istanbul is",
+   "1": "The main language of Turkey is"
+  },
+  "hops": [
+   [
+    "The city where the Topkapi Palace is located is",
+    "Istanbul"
+   ],
+   [
+    "The country that contains Istanbul is",
+    "Turkey"
+   ],
+   [
+    "The main language of Turkey is",
+    "Turkish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-istanbul-bazaar",
+  "x": "the Grand Bazaar",
+  "z1": "Istanbul",
+  "z2": "Turkey",
+  "y": "Turkish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Grand Bazaar is located is",
+   "2": "The main language of the country that contains Istanbul is",
+   "1": "The main language of Turkey is"
+  },
+  "hops": [
+   [
+    "The city where the Grand Bazaar is located is",
+    "Istanbul"
+   ],
+   [
+    "The country that contains Istanbul is",
+    "Turkey"
+   ],
+   [
+    "The main language of Turkey is",
+    "Turkish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-seattle-market",
+  "x": "Pike Place Market",
+  "z1": "Seattle",
+  "z2": "America",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where Pike Place Market is located is",
+   "2": "The main language of the country that contains Seattle is",
+   "1": "The main language of America is"
+  },
+  "hops": [
+   [
+    "The city where Pike Place Market is located is",
+    "Seattle"
+   ],
+   [
+    "The country that contains Seattle is",
+    "America"
+   ],
+   [
+    "The main language of America is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-chicago-tower",
+  "x": "the Willis Tower",
+  "z1": "Chicago",
+  "z2": "America",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Willis Tower is located is",
+   "2": "The main language of the country that contains Chicago is",
+   "1": "The main language of America is"
+  },
+  "hops": [
+   [
+    "The city where the Willis Tower is located is",
+    "Chicago"
+   ],
+   [
+    "The country that contains Chicago is",
+    "America"
+   ],
+   [
+    "The main language of America is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-bangkok-palace",
+  "x": "the Grand Palace",
+  "z1": "Bangkok",
+  "z2": "Thailand",
+  "y": "Thai",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Grand Palace is located is",
+   "2": "The main language of the country that contains Bangkok is",
+   "1": "The main language of Thailand is"
+  },
+  "hops": [
+   [
+    "The city where the Grand Palace is located is",
+    "Bangkok"
+   ],
+   [
+    "The country that contains Bangkok is",
+    "Thailand"
+   ],
+   [
+    "The main language of Thailand is",
+    "Thai"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-copenhagen-harbour",
+  "x": "the Nyhavn harbour",
+  "z1": "Copenhagen",
+  "z2": "Denmark",
+  "y": "Danish",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Nyhavn harbour is located is",
+   "2": "The main language of the country that contains Copenhagen is",
+   "1": "The main language of Denmark is"
+  },
+  "hops": [
+   [
+    "The city where the Nyhavn harbour is located is",
+    "Copenhagen"
+   ],
+   [
+    "The country that contains Copenhagen is",
+    "Denmark"
+   ],
+   [
+    "The main language of Denmark is",
+    "Danish"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-amsterdam-museum",
+  "x": "the Van Gogh Museum",
+  "z1": "Amsterdam",
+  "z2": "Netherlands",
+  "y": "Dutch",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Van Gogh Museum is located is",
+   "2": "The main language of the country that contains Amsterdam is",
+   "1": "The main language of Netherlands is"
+  },
+  "hops": [
+   [
+    "The city where the Van Gogh Museum is located is",
+    "Amsterdam"
+   ],
+   [
+    "The country that contains Amsterdam is",
+    "Netherlands"
+   ],
+   [
+    "The main language of Netherlands is",
+    "Dutch"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-vienna-cathedral",
+  "x": "St. Stephen's Cathedral",
+  "z1": "Vienna",
+  "z2": "Austria",
+  "y": "German",
+  "prompts": {
+   "3": "The main language of the country that contains the city where St. Stephen's Cathedral is located is",
+   "2": "The main language of the country that contains Vienna is",
+   "1": "The main language of Austria is"
+  },
+  "hops": [
+   [
+    "The city where St. Stephen's Cathedral is located is",
+    "Vienna"
+   ],
+   [
+    "The country that contains Vienna is",
+    "Austria"
+   ],
+   [
+    "The main language of Austria is",
+    "German"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-seoul-tower",
+  "x": "the Lotte World Tower",
+  "z1": "Seoul",
+  "z2": "Korea",
+  "y": "Korean",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the Lotte World Tower is located is",
+   "2": "The main language of the country that contains Seoul is",
+   "1": "The main language of Korea is"
+  },
+  "hops": [
+   [
+    "The city where the Lotte World Tower is located is",
+    "Seoul"
+   ],
+   [
+    "The country that contains Seoul is",
+    "Korea"
+   ],
+   [
+    "The main language of Korea is",
+    "Korean"
+   ]
+  ]
+ },
+ {
+  "family": "relational",
+  "name": "rel-toronto-tower",
+  "x": "the CN Tower",
+  "z1": "Toronto",
+  "z2": "Canada",
+  "y": "English",
+  "prompts": {
+   "3": "The main language of the country that contains the city where the CN Tower is located is",
+   "2": "The main language of the country that contains Toronto is",
+   "1": "The main language of Canada is"
+  },
+  "hops": [
+   [
+    "The city where the CN Tower is located is",
+    "Toronto"
+   ],
+   [
+    "The country that contains Toronto is",
+    "Canada"
+   ],
+   [
+    "The main language of Canada is",
+    "English"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-14-9-64",
+  "a": 29,
+  "b": 14,
+  "c": 9,
+  "d": 64,
+  "z1": "43",
+  "z2": "387",
+  "y": "451",
+  "prompts": {
+   "3": "((29 + 14) × 9) + 64 =",
+   "2": "(29 + 14) × 9 ="
+  },
+  "hops": [
+   [
+    "29 + 14 =",
+    "43"
+   ],
+   [
+    "43 × 9 =",
+    "387"
+   ],
+   [
+    "387 + 64 =",
+    "451"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-10-7-73",
+  "a": 3,
+  "b": 10,
+  "c": 7,
+  "d": 73,
+  "z1": "13",
+  "z2": "91",
+  "y": "164",
+  "prompts": {
+   "3": "((3 + 10) × 7) + 73 =",
+   "2": "(3 + 10) × 7 ="
+  },
+  "hops": [
+   [
+    "3 + 10 =",
+    "13"
+   ],
+   [
+    "13 × 7 =",
+    "91"
+   ],
+   [
+    "91 + 73 =",
+    "164"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-14-27-9-49",
+  "a": 14,
+  "b": 27,
+  "c": 9,
+  "d": 49,
+  "z1": "41",
+  "z2": "369",
+  "y": "418",
+  "prompts": {
+   "3": "((14 + 27) × 9) + 49 =",
+   "2": "(14 + 27) × 9 ="
+  },
+  "hops": [
+   [
+    "14 + 27 =",
+    "41"
+   ],
+   [
+    "41 × 9 =",
+    "369"
+   ],
+   [
+    "369 + 49 =",
+    "418"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-13-7-38",
+  "a": 17,
+  "b": 13,
+  "c": 7,
+  "d": 38,
+  "z1": "30",
+  "z2": "210",
+  "y": "248",
+  "prompts": {
+   "3": "((17 + 13) × 7) + 38 =",
+   "2": "(17 + 13) × 7 ="
+  },
+  "hops": [
+   [
+    "17 + 13 =",
+    "30"
+   ],
+   [
+    "30 × 7 =",
+    "210"
+   ],
+   [
+    "210 + 38 =",
+    "248"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-18-6-5-28",
+  "a": 18,
+  "b": 6,
+  "c": 5,
+  "d": 28,
+  "z1": "24",
+  "z2": "120",
+  "y": "148",
+  "prompts": {
+   "3": "((18 + 6) × 5) + 28 =",
+   "2": "(18 + 6) × 5 ="
+  },
+  "hops": [
+   [
+    "18 + 6 =",
+    "24"
+   ],
+   [
+    "24 × 5 =",
+    "120"
+   ],
+   [
+    "120 + 28 =",
+    "148"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-26-5-7-43",
+  "a": 26,
+  "b": 5,
+  "c": 7,
+  "d": 43,
+  "z1": "31",
+  "z2": "217",
+  "y": "260",
+  "prompts": {
+   "3": "((26 + 5) × 7) + 43 =",
+   "2": "(26 + 5) × 7 ="
+  },
+  "hops": [
+   [
+    "26 + 5 =",
+    "31"
+   ],
+   [
+    "31 × 7 =",
+    "217"
+   ],
+   [
+    "217 + 43 =",
+    "260"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-24-9-88",
+  "a": 19,
+  "b": 24,
+  "c": 9,
+  "d": 88,
+  "z1": "43",
+  "z2": "387",
+  "y": "475",
+  "prompts": {
+   "3": "((19 + 24) × 9) + 88 =",
+   "2": "(19 + 24) × 9 ="
+  },
+  "hops": [
+   [
+    "19 + 24 =",
+    "43"
+   ],
+   [
+    "43 × 9 =",
+    "387"
+   ],
+   [
+    "387 + 88 =",
+    "475"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-6-11-3-20",
+  "a": 6,
+  "b": 11,
+  "c": 3,
+  "d": 20,
+  "z1": "17",
+  "z2": "51",
+  "y": "71",
+  "prompts": {
+   "3": "((6 + 11) × 3) + 20 =",
+   "2": "(6 + 11) × 3 ="
+  },
+  "hops": [
+   [
+    "6 + 11 =",
+    "17"
+   ],
+   [
+    "17 × 3 =",
+    "51"
+   ],
+   [
+    "51 + 20 =",
+    "71"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-23-5-71",
+  "a": 29,
+  "b": 23,
+  "c": 5,
+  "d": 71,
+  "z1": "52",
+  "z2": "260",
+  "y": "331",
+  "prompts": {
+   "3": "((29 + 23) × 5) + 71 =",
+   "2": "(29 + 23) × 5 ="
+  },
+  "hops": [
+   [
+    "29 + 23 =",
+    "52"
+   ],
+   [
+    "52 × 5 =",
+    "260"
+   ],
+   [
+    "260 + 71 =",
+    "331"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-5-5-66",
+  "a": 19,
+  "b": 5,
+  "c": 5,
+  "d": 66,
+  "z1": "24",
+  "z2": "120",
+  "y": "186",
+  "prompts": {
+   "3": "((19 + 5) × 5) + 66 =",
+   "2": "(19 + 5) × 5 ="
+  },
+  "hops": [
+   [
+    "19 + 5 =",
+    "24"
+   ],
+   [
+    "24 × 5 =",
+    "120"
+   ],
+   [
+    "120 + 66 =",
+    "186"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-21-8-37",
+  "a": 12,
+  "b": 21,
+  "c": 8,
+  "d": 37,
+  "z1": "33",
+  "z2": "264",
+  "y": "301",
+  "prompts": {
+   "3": "((12 + 21) × 8) + 37 =",
+   "2": "(12 + 21) × 8 ="
+  },
+  "hops": [
+   [
+    "12 + 21 =",
+    "33"
+   ],
+   [
+    "33 × 8 =",
+    "264"
+   ],
+   [
+    "264 + 37 =",
+    "301"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-17-6-77",
+  "a": 19,
+  "b": 17,
+  "c": 6,
+  "d": 77,
+  "z1": "36",
+  "z2": "216",
+  "y": "293",
+  "prompts": {
+   "3": "((19 + 17) × 6) + 77 =",
+   "2": "(19 + 17) × 6 ="
+  },
+  "hops": [
+   [
+    "19 + 17 =",
+    "36"
+   ],
+   [
+    "36 × 6 =",
+    "216"
+   ],
+   [
+    "216 + 77 =",
+    "293"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-3-9-81",
+  "a": 10,
+  "b": 3,
+  "c": 9,
+  "d": 81,
+  "z1": "13",
+  "z2": "117",
+  "y": "198",
+  "prompts": {
+   "3": "((10 + 3) × 9) + 81 =",
+   "2": "(10 + 3) × 9 ="
+  },
+  "hops": [
+   [
+    "10 + 3 =",
+    "13"
+   ],
+   [
+    "13 × 9 =",
+    "117"
+   ],
+   [
+    "117 + 81 =",
+    "198"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-2-4-8-62",
+  "a": 2,
+  "b": 4,
+  "c": 8,
+  "d": 62,
+  "z1": "6",
+  "z2": "48",
+  "y": "110",
+  "prompts": {
+   "3": "((2 + 4) × 8) + 62 =",
+   "2": "(2 + 4) × 8 ="
+  },
+  "hops": [
+   [
+    "2 + 4 =",
+    "6"
+   ],
+   [
+    "6 × 8 =",
+    "48"
+   ],
+   [
+    "48 + 62 =",
+    "110"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-24-28-9-96",
+  "a": 24,
+  "b": 28,
+  "c": 9,
+  "d": 96,
+  "z1": "52",
+  "z2": "468",
+  "y": "564",
+  "prompts": {
+   "3": "((24 + 28) × 9) + 96 =",
+   "2": "(24 + 28) × 9 ="
+  },
+  "hops": [
+   [
+    "24 + 28 =",
+    "52"
+   ],
+   [
+    "52 × 9 =",
+    "468"
+   ],
+   [
+    "468 + 96 =",
+    "564"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-22-2-7-74",
+  "a": 22,
+  "b": 2,
+  "c": 7,
+  "d": 74,
+  "z1": "24",
+  "z2": "168",
+  "y": "242",
+  "prompts": {
+   "3": "((22 + 2) × 7) + 74 =",
+   "2": "(22 + 2) × 7 ="
+  },
+  "hops": [
+   [
+    "22 + 2 =",
+    "24"
+   ],
+   [
+    "24 × 7 =",
+    "168"
+   ],
+   [
+    "168 + 74 =",
+    "242"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-29-5-42",
+  "a": 28,
+  "b": 29,
+  "c": 5,
+  "d": 42,
+  "z1": "57",
+  "z2": "285",
+  "y": "327",
+  "prompts": {
+   "3": "((28 + 29) × 5) + 42 =",
+   "2": "(28 + 29) × 5 ="
+  },
+  "hops": [
+   [
+    "28 + 29 =",
+    "57"
+   ],
+   [
+    "57 × 5 =",
+    "285"
+   ],
+   [
+    "285 + 42 =",
+    "327"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-25-12-8-19",
+  "a": 25,
+  "b": 12,
+  "c": 8,
+  "d": 19,
+  "z1": "37",
+  "z2": "296",
+  "y": "315",
+  "prompts": {
+   "3": "((25 + 12) × 8) + 19 =",
+   "2": "(25 + 12) × 8 ="
+  },
+  "hops": [
+   [
+    "25 + 12 =",
+    "37"
+   ],
+   [
+    "37 × 8 =",
+    "296"
+   ],
+   [
+    "296 + 19 =",
+    "315"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-20-4-41",
+  "a": 8,
+  "b": 20,
+  "c": 4,
+  "d": 41,
+  "z1": "28",
+  "z2": "112",
+  "y": "153",
+  "prompts": {
+   "3": "((8 + 20) × 4) + 41 =",
+   "2": "(8 + 20) × 4 ="
+  },
+  "hops": [
+   [
+    "8 + 20 =",
+    "28"
+   ],
+   [
+    "28 × 4 =",
+    "112"
+   ],
+   [
+    "112 + 41 =",
+    "153"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-27-6-9-80",
+  "a": 27,
+  "b": 6,
+  "c": 9,
+  "d": 80,
+  "z1": "33",
+  "z2": "297",
+  "y": "377",
+  "prompts": {
+   "3": "((27 + 6) × 9) + 80 =",
+   "2": "(27 + 6) × 9 ="
+  },
+  "hops": [
+   [
+    "27 + 6 =",
+    "33"
+   ],
+   [
+    "33 × 9 =",
+    "297"
+   ],
+   [
+    "297 + 80 =",
+    "377"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-16-4-3-51",
+  "a": 16,
+  "b": 4,
+  "c": 3,
+  "d": 51,
+  "z1": "20",
+  "z2": "60",
+  "y": "111",
+  "prompts": {
+   "3": "((16 + 4) × 3) + 51 =",
+   "2": "(16 + 4) × 3 ="
+  },
+  "hops": [
+   [
+    "16 + 4 =",
+    "20"
+   ],
+   [
+    "20 × 3 =",
+    "60"
+   ],
+   [
+    "60 + 51 =",
+    "111"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-18-17-3-49",
+  "a": 18,
+  "b": 17,
+  "c": 3,
+  "d": 49,
+  "z1": "35",
+  "z2": "105",
+  "y": "154",
+  "prompts": {
+   "3": "((18 + 17) × 3) + 49 =",
+   "2": "(18 + 17) × 3 ="
+  },
+  "hops": [
+   [
+    "18 + 17 =",
+    "35"
+   ],
+   [
+    "35 × 3 =",
+    "105"
+   ],
+   [
+    "105 + 49 =",
+    "154"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-11-8-26",
+  "a": 19,
+  "b": 11,
+  "c": 8,
+  "d": 26,
+  "z1": "30",
+  "z2": "240",
+  "y": "266",
+  "prompts": {
+   "3": "((19 + 11) × 8) + 26 =",
+   "2": "(19 + 11) × 8 ="
+  },
+  "hops": [
+   [
+    "19 + 11 =",
+    "30"
+   ],
+   [
+    "30 × 8 =",
+    "240"
+   ],
+   [
+    "240 + 26 =",
+    "266"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-12-9-80",
+  "a": 19,
+  "b": 12,
+  "c": 9,
+  "d": 80,
+  "z1": "31",
+  "z2": "279",
+  "y": "359",
+  "prompts": {
+   "3": "((19 + 12) × 9) + 80 =",
+   "2": "(19 + 12) × 9 ="
+  },
+  "hops": [
+   [
+    "19 + 12 =",
+    "31"
+   ],
+   [
+    "31 × 9 =",
+    "279"
+   ],
+   [
+    "279 + 80 =",
+    "359"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-27-7-81",
+  "a": 8,
+  "b": 27,
+  "c": 7,
+  "d": 81,
+  "z1": "35",
+  "z2": "245",
+  "y": "326",
+  "prompts": {
+   "3": "((8 + 27) × 7) + 81 =",
+   "2": "(8 + 27) × 7 ="
+  },
+  "hops": [
+   [
+    "8 + 27 =",
+    "35"
+   ],
+   [
+    "35 × 7 =",
+    "245"
+   ],
+   [
+    "245 + 81 =",
+    "326"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-20-11-6-22",
+  "a": 20,
+  "b": 11,
+  "c": 6,
+  "d": 22,
+  "z1": "31",
+  "z2": "186",
+  "y": "208",
+  "prompts": {
+   "3": "((20 + 11) × 6) + 22 =",
+   "2": "(20 + 11) × 6 ="
+  },
+  "hops": [
+   [
+    "20 + 11 =",
+    "31"
+   ],
+   [
+    "31 × 6 =",
+    "186"
+   ],
+   [
+    "186 + 22 =",
+    "208"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-21-27-6-51",
+  "a": 21,
+  "b": 27,
+  "c": 6,
+  "d": 51,
+  "z1": "48",
+  "z2": "288",
+  "y": "339",
+  "prompts": {
+   "3": "((21 + 27) × 6) + 51 =",
+   "2": "(21 + 27) × 6 ="
+  },
+  "hops": [
+   [
+    "21 + 27 =",
+    "48"
+   ],
+   [
+    "48 × 6 =",
+    "288"
+   ],
+   [
+    "288 + 51 =",
+    "339"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-20-9-5-34",
+  "a": 20,
+  "b": 9,
+  "c": 5,
+  "d": 34,
+  "z1": "29",
+  "z2": "145",
+  "y": "179",
+  "prompts": {
+   "3": "((20 + 9) × 5) + 34 =",
+   "2": "(20 + 9) × 5 ="
+  },
+  "hops": [
+   [
+    "20 + 9 =",
+    "29"
+   ],
+   [
+    "29 × 5 =",
+    "145"
+   ],
+   [
+    "145 + 34 =",
+    "179"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-28-4-15",
+  "a": 8,
+  "b": 28,
+  "c": 4,
+  "d": 15,
+  "z1": "36",
+  "z2": "144",
+  "y": "159",
+  "prompts": {
+   "3": "((8 + 28) × 4) + 15 =",
+   "2": "(8 + 28) × 4 ="
+  },
+  "hops": [
+   [
+    "8 + 28 =",
+    "36"
+   ],
+   [
+    "36 × 4 =",
+    "144"
+   ],
+   [
+    "144 + 15 =",
+    "159"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-21-23-5-71",
+  "a": 21,
+  "b": 23,
+  "c": 5,
+  "d": 71,
+  "z1": "44",
+  "z2": "220",
+  "y": "291",
+  "prompts": {
+   "3": "((21 + 23) × 5) + 71 =",
+   "2": "(21 + 23) × 5 ="
+  },
+  "hops": [
+   [
+    "21 + 23 =",
+    "44"
+   ],
+   [
+    "44 × 5 =",
+    "220"
+   ],
+   [
+    "220 + 71 =",
+    "291"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-24-28-7-98",
+  "a": 24,
+  "b": 28,
+  "c": 7,
+  "d": 98,
+  "z1": "52",
+  "z2": "364",
+  "y": "462",
+  "prompts": {
+   "3": "((24 + 28) × 7) + 98 =",
+   "2": "(24 + 28) × 7 ="
+  },
+  "hops": [
+   [
+    "24 + 28 =",
+    "52"
+   ],
+   [
+    "52 × 7 =",
+    "364"
+   ],
+   [
+    "364 + 98 =",
+    "462"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-14-28-8-78",
+  "a": 14,
+  "b": 28,
+  "c": 8,
+  "d": 78,
+  "z1": "42",
+  "z2": "336",
+  "y": "414",
+  "prompts": {
+   "3": "((14 + 28) × 8) + 78 =",
+   "2": "(14 + 28) × 8 ="
+  },
+  "hops": [
+   [
+    "14 + 28 =",
+    "42"
+   ],
+   [
+    "42 × 8 =",
+    "336"
+   ],
+   [
+    "336 + 78 =",
+    "414"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-18-9-41",
+  "a": 10,
+  "b": 18,
+  "c": 9,
+  "d": 41,
+  "z1": "28",
+  "z2": "252",
+  "y": "293",
+  "prompts": {
+   "3": "((10 + 18) × 9) + 41 =",
+   "2": "(10 + 18) × 9 ="
+  },
+  "hops": [
+   [
+    "10 + 18 =",
+    "28"
+   ],
+   [
+    "28 × 9 =",
+    "252"
+   ],
+   [
+    "252 + 41 =",
+    "293"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-8-8-86",
+  "a": 29,
+  "b": 8,
+  "c": 8,
+  "d": 86,
+  "z1": "37",
+  "z2": "296",
+  "y": "382",
+  "prompts": {
+   "3": "((29 + 8) × 8) + 86 =",
+   "2": "(29 + 8) × 8 ="
+  },
+  "hops": [
+   [
+    "29 + 8 =",
+    "37"
+   ],
+   [
+    "37 × 8 =",
+    "296"
+   ],
+   [
+    "296 + 86 =",
+    "382"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-15-7-46",
+  "a": 28,
+  "b": 15,
+  "c": 7,
+  "d": 46,
+  "z1": "43",
+  "z2": "301",
+  "y": "347",
+  "prompts": {
+   "3": "((28 + 15) × 7) + 46 =",
+   "2": "(28 + 15) × 7 ="
+  },
+  "hops": [
+   [
+    "28 + 15 =",
+    "43"
+   ],
+   [
+    "43 × 7 =",
+    "301"
+   ],
+   [
+    "301 + 46 =",
+    "347"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-16-17-8-93",
+  "a": 16,
+  "b": 17,
+  "c": 8,
+  "d": 93,
+  "z1": "33",
+  "z2": "264",
+  "y": "357",
+  "prompts": {
+   "3": "((16 + 17) × 8) + 93 =",
+   "2": "(16 + 17) × 8 ="
+  },
+  "hops": [
+   [
+    "16 + 17 =",
+    "33"
+   ],
+   [
+    "33 × 8 =",
+    "264"
+   ],
+   [
+    "264 + 93 =",
+    "357"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-24-27-5-21",
+  "a": 24,
+  "b": 27,
+  "c": 5,
+  "d": 21,
+  "z1": "51",
+  "z2": "255",
+  "y": "276",
+  "prompts": {
+   "3": "((24 + 27) × 5) + 21 =",
+   "2": "(24 + 27) × 5 ="
+  },
+  "hops": [
+   [
+    "24 + 27 =",
+    "51"
+   ],
+   [
+    "51 × 5 =",
+    "255"
+   ],
+   [
+    "255 + 21 =",
+    "276"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-21-3-73",
+  "a": 12,
+  "b": 21,
+  "c": 3,
+  "d": 73,
+  "z1": "33",
+  "z2": "99",
+  "y": "172",
+  "prompts": {
+   "3": "((12 + 21) × 3) + 73 =",
+   "2": "(12 + 21) × 3 ="
+  },
+  "hops": [
+   [
+    "12 + 21 =",
+    "33"
+   ],
+   [
+    "33 × 3 =",
+    "99"
+   ],
+   [
+    "99 + 73 =",
+    "172"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-20-22-5-35",
+  "a": 20,
+  "b": 22,
+  "c": 5,
+  "d": 35,
+  "z1": "42",
+  "z2": "210",
+  "y": "245",
+  "prompts": {
+   "3": "((20 + 22) × 5) + 35 =",
+   "2": "(20 + 22) × 5 ="
+  },
+  "hops": [
+   [
+    "20 + 22 =",
+    "42"
+   ],
+   [
+    "42 × 5 =",
+    "210"
+   ],
+   [
+    "210 + 35 =",
+    "245"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-9-2-8-45",
+  "a": 9,
+  "b": 2,
+  "c": 8,
+  "d": 45,
+  "z1": "11",
+  "z2": "88",
+  "y": "133",
+  "prompts": {
+   "3": "((9 + 2) × 8) + 45 =",
+   "2": "(9 + 2) × 8 ="
+  },
+  "hops": [
+   [
+    "9 + 2 =",
+    "11"
+   ],
+   [
+    "11 × 8 =",
+    "88"
+   ],
+   [
+    "88 + 45 =",
+    "133"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-24-4-58",
+  "a": 5,
+  "b": 24,
+  "c": 4,
+  "d": 58,
+  "z1": "29",
+  "z2": "116",
+  "y": "174",
+  "prompts": {
+   "3": "((5 + 24) × 4) + 58 =",
+   "2": "(5 + 24) × 4 ="
+  },
+  "hops": [
+   [
+    "5 + 24 =",
+    "29"
+   ],
+   [
+    "29 × 4 =",
+    "116"
+   ],
+   [
+    "116 + 58 =",
+    "174"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-27-7-5-65",
+  "a": 27,
+  "b": 7,
+  "c": 5,
+  "d": 65,
+  "z1": "34",
+  "z2": "170",
+  "y": "235",
+  "prompts": {
+   "3": "((27 + 7) × 5) + 65 =",
+   "2": "(27 + 7) × 5 ="
+  },
+  "hops": [
+   [
+    "27 + 7 =",
+    "34"
+   ],
+   [
+    "34 × 5 =",
+    "170"
+   ],
+   [
+    "170 + 65 =",
+    "235"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-3-3-29",
+  "a": 28,
+  "b": 3,
+  "c": 3,
+  "d": 29,
+  "z1": "31",
+  "z2": "93",
+  "y": "122",
+  "prompts": {
+   "3": "((28 + 3) × 3) + 29 =",
+   "2": "(28 + 3) × 3 ="
+  },
+  "hops": [
+   [
+    "28 + 3 =",
+    "31"
+   ],
+   [
+    "31 × 3 =",
+    "93"
+   ],
+   [
+    "93 + 29 =",
+    "122"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-24-4-16",
+  "a": 29,
+  "b": 24,
+  "c": 4,
+  "d": 16,
+  "z1": "53",
+  "z2": "212",
+  "y": "228",
+  "prompts": {
+   "3": "((29 + 24) × 4) + 16 =",
+   "2": "(29 + 24) × 4 ="
+  },
+  "hops": [
+   [
+    "29 + 24 =",
+    "53"
+   ],
+   [
+    "53 × 4 =",
+    "212"
+   ],
+   [
+    "212 + 16 =",
+    "228"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-20-8-79",
+  "a": 28,
+  "b": 20,
+  "c": 8,
+  "d": 79,
+  "z1": "48",
+  "z2": "384",
+  "y": "463",
+  "prompts": {
+   "3": "((28 + 20) × 8) + 79 =",
+   "2": "(28 + 20) × 8 ="
+  },
+  "hops": [
+   [
+    "28 + 20 =",
+    "48"
+   ],
+   [
+    "48 × 8 =",
+    "384"
+   ],
+   [
+    "384 + 79 =",
+    "463"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-21-23-3-14",
+  "a": 21,
+  "b": 23,
+  "c": 3,
+  "d": 14,
+  "z1": "44",
+  "z2": "132",
+  "y": "146",
+  "prompts": {
+   "3": "((21 + 23) × 3) + 14 =",
+   "2": "(21 + 23) × 3 ="
+  },
+  "hops": [
+   [
+    "21 + 23 =",
+    "44"
+   ],
+   [
+    "44 × 3 =",
+    "132"
+   ],
+   [
+    "132 + 14 =",
+    "146"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-22-4-88",
+  "a": 5,
+  "b": 22,
+  "c": 4,
+  "d": 88,
+  "z1": "27",
+  "z2": "108",
+  "y": "196",
+  "prompts": {
+   "3": "((5 + 22) × 4) + 88 =",
+   "2": "(5 + 22) × 4 ="
+  },
+  "hops": [
+   [
+    "5 + 22 =",
+    "27"
+   ],
+   [
+    "27 × 4 =",
+    "108"
+   ],
+   [
+    "108 + 88 =",
+    "196"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-20-3-61",
+  "a": 28,
+  "b": 20,
+  "c": 3,
+  "d": 61,
+  "z1": "48",
+  "z2": "144",
+  "y": "205",
+  "prompts": {
+   "3": "((28 + 20) × 3) + 61 =",
+   "2": "(28 + 20) × 3 ="
+  },
+  "hops": [
+   [
+    "28 + 20 =",
+    "48"
+   ],
+   [
+    "48 × 3 =",
+    "144"
+   ],
+   [
+    "144 + 61 =",
+    "205"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-4-13-9-25",
+  "a": 4,
+  "b": 13,
+  "c": 9,
+  "d": 25,
+  "z1": "17",
+  "z2": "153",
+  "y": "178",
+  "prompts": {
+   "3": "((4 + 13) × 9) + 25 =",
+   "2": "(4 + 13) × 9 ="
+  },
+  "hops": [
+   [
+    "4 + 13 =",
+    "17"
+   ],
+   [
+    "17 × 9 =",
+    "153"
+   ],
+   [
+    "153 + 25 =",
+    "178"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-21-3-35",
+  "a": 3,
+  "b": 21,
+  "c": 3,
+  "d": 35,
+  "z1": "24",
+  "z2": "72",
+  "y": "107",
+  "prompts": {
+   "3": "((3 + 21) × 3) + 35 =",
+   "2": "(3 + 21) × 3 ="
+  },
+  "hops": [
+   [
+    "3 + 21 =",
+    "24"
+   ],
+   [
+    "24 × 3 =",
+    "72"
+   ],
+   [
+    "72 + 35 =",
+    "107"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-7-24-3-72",
+  "a": 7,
+  "b": 24,
+  "c": 3,
+  "d": 72,
+  "z1": "31",
+  "z2": "93",
+  "y": "165",
+  "prompts": {
+   "3": "((7 + 24) × 3) + 72 =",
+   "2": "(7 + 24) × 3 ="
+  },
+  "hops": [
+   [
+    "7 + 24 =",
+    "31"
+   ],
+   [
+    "31 × 3 =",
+    "93"
+   ],
+   [
+    "93 + 72 =",
+    "165"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-25-9-18",
+  "a": 8,
+  "b": 25,
+  "c": 9,
+  "d": 18,
+  "z1": "33",
+  "z2": "297",
+  "y": "315",
+  "prompts": {
+   "3": "((8 + 25) × 9) + 18 =",
+   "2": "(8 + 25) × 9 ="
+  },
+  "hops": [
+   [
+    "8 + 25 =",
+    "33"
+   ],
+   [
+    "33 × 9 =",
+    "297"
+   ],
+   [
+    "297 + 18 =",
+    "315"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-23-2-7-65",
+  "a": 23,
+  "b": 2,
+  "c": 7,
+  "d": 65,
+  "z1": "25",
+  "z2": "175",
+  "y": "240",
+  "prompts": {
+   "3": "((23 + 2) × 7) + 65 =",
+   "2": "(23 + 2) × 7 ="
+  },
+  "hops": [
+   [
+    "23 + 2 =",
+    "25"
+   ],
+   [
+    "25 × 7 =",
+    "175"
+   ],
+   [
+    "175 + 65 =",
+    "240"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-21-5-9-44",
+  "a": 21,
+  "b": 5,
+  "c": 9,
+  "d": 44,
+  "z1": "26",
+  "z2": "234",
+  "y": "278",
+  "prompts": {
+   "3": "((21 + 5) × 9) + 44 =",
+   "2": "(21 + 5) × 9 ="
+  },
+  "hops": [
+   [
+    "21 + 5 =",
+    "26"
+   ],
+   [
+    "26 × 9 =",
+    "234"
+   ],
+   [
+    "234 + 44 =",
+    "278"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-4-9-3-93",
+  "a": 4,
+  "b": 9,
+  "c": 3,
+  "d": 93,
+  "z1": "13",
+  "z2": "39",
+  "y": "132",
+  "prompts": {
+   "3": "((4 + 9) × 3) + 93 =",
+   "2": "(4 + 9) × 3 ="
+  },
+  "hops": [
+   [
+    "4 + 9 =",
+    "13"
+   ],
+   [
+    "13 × 3 =",
+    "39"
+   ],
+   [
+    "39 + 93 =",
+    "132"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-11-13-6-34",
+  "a": 11,
+  "b": 13,
+  "c": 6,
+  "d": 34,
+  "z1": "24",
+  "z2": "144",
+  "y": "178",
+  "prompts": {
+   "3": "((11 + 13) × 6) + 34 =",
+   "2": "(11 + 13) × 6 ="
+  },
+  "hops": [
+   [
+    "11 + 13 =",
+    "24"
+   ],
+   [
+    "24 × 6 =",
+    "144"
+   ],
+   [
+    "144 + 34 =",
+    "178"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-18-6-16",
+  "a": 3,
+  "b": 18,
+  "c": 6,
+  "d": 16,
+  "z1": "21",
+  "z2": "126",
+  "y": "142",
+  "prompts": {
+   "3": "((3 + 18) × 6) + 16 =",
+   "2": "(3 + 18) × 6 ="
+  },
+  "hops": [
+   [
+    "3 + 18 =",
+    "21"
+   ],
+   [
+    "21 × 6 =",
+    "126"
+   ],
+   [
+    "126 + 16 =",
+    "142"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-21-5-8-61",
+  "a": 21,
+  "b": 5,
+  "c": 8,
+  "d": 61,
+  "z1": "26",
+  "z2": "208",
+  "y": "269",
+  "prompts": {
+   "3": "((21 + 5) × 8) + 61 =",
+   "2": "(21 + 5) × 8 ="
+  },
+  "hops": [
+   [
+    "21 + 5 =",
+    "26"
+   ],
+   [
+    "26 × 8 =",
+    "208"
+   ],
+   [
+    "208 + 61 =",
+    "269"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-10-5-71",
+  "a": 8,
+  "b": 10,
+  "c": 5,
+  "d": 71,
+  "z1": "18",
+  "z2": "90",
+  "y": "161",
+  "prompts": {
+   "3": "((8 + 10) × 5) + 71 =",
+   "2": "(8 + 10) × 5 ="
+  },
+  "hops": [
+   [
+    "8 + 10 =",
+    "18"
+   ],
+   [
+    "18 × 5 =",
+    "90"
+   ],
+   [
+    "90 + 71 =",
+    "161"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-20-4-97",
+  "a": 28,
+  "b": 20,
+  "c": 4,
+  "d": 97,
+  "z1": "48",
+  "z2": "192",
+  "y": "289",
+  "prompts": {
+   "3": "((28 + 20) × 4) + 97 =",
+   "2": "(28 + 20) × 4 ="
+  },
+  "hops": [
+   [
+    "28 + 20 =",
+    "48"
+   ],
+   [
+    "48 × 4 =",
+    "192"
+   ],
+   [
+    "192 + 97 =",
+    "289"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-26-3-97",
+  "a": 8,
+  "b": 26,
+  "c": 3,
+  "d": 97,
+  "z1": "34",
+  "z2": "102",
+  "y": "199",
+  "prompts": {
+   "3": "((8 + 26) × 3) + 97 =",
+   "2": "(8 + 26) × 3 ="
+  },
+  "hops": [
+   [
+    "8 + 26 =",
+    "34"
+   ],
+   [
+    "34 × 3 =",
+    "102"
+   ],
+   [
+    "102 + 97 =",
+    "199"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-7-29-4-54",
+  "a": 7,
+  "b": 29,
+  "c": 4,
+  "d": 54,
+  "z1": "36",
+  "z2": "144",
+  "y": "198",
+  "prompts": {
+   "3": "((7 + 29) × 4) + 54 =",
+   "2": "(7 + 29) × 4 ="
+  },
+  "hops": [
+   [
+    "7 + 29 =",
+    "36"
+   ],
+   [
+    "36 × 4 =",
+    "144"
+   ],
+   [
+    "144 + 54 =",
+    "198"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-18-10-3-87",
+  "a": 18,
+  "b": 10,
+  "c": 3,
+  "d": 87,
+  "z1": "28",
+  "z2": "84",
+  "y": "171",
+  "prompts": {
+   "3": "((18 + 10) × 3) + 87 =",
+   "2": "(18 + 10) × 3 ="
+  },
+  "hops": [
+   [
+    "18 + 10 =",
+    "28"
+   ],
+   [
+    "28 × 3 =",
+    "84"
+   ],
+   [
+    "84 + 87 =",
+    "171"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-16-23-4-12",
+  "a": 16,
+  "b": 23,
+  "c": 4,
+  "d": 12,
+  "z1": "39",
+  "z2": "156",
+  "y": "168",
+  "prompts": {
+   "3": "((16 + 23) × 4) + 12 =",
+   "2": "(16 + 23) × 4 ="
+  },
+  "hops": [
+   [
+    "16 + 23 =",
+    "39"
+   ],
+   [
+    "39 × 4 =",
+    "156"
+   ],
+   [
+    "156 + 12 =",
+    "168"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-23-6-83",
+  "a": 17,
+  "b": 23,
+  "c": 6,
+  "d": 83,
+  "z1": "40",
+  "z2": "240",
+  "y": "323",
+  "prompts": {
+   "3": "((17 + 23) × 6) + 83 =",
+   "2": "(17 + 23) × 6 ="
+  },
+  "hops": [
+   [
+    "17 + 23 =",
+    "40"
+   ],
+   [
+    "40 × 6 =",
+    "240"
+   ],
+   [
+    "240 + 83 =",
+    "323"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-18-5-94",
+  "a": 29,
+  "b": 18,
+  "c": 5,
+  "d": 94,
+  "z1": "47",
+  "z2": "235",
+  "y": "329",
+  "prompts": {
+   "3": "((29 + 18) × 5) + 94 =",
+   "2": "(29 + 18) × 5 ="
+  },
+  "hops": [
+   [
+    "29 + 18 =",
+    "47"
+   ],
+   [
+    "47 × 5 =",
+    "235"
+   ],
+   [
+    "235 + 94 =",
+    "329"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-13-14-9-95",
+  "a": 13,
+  "b": 14,
+  "c": 9,
+  "d": 95,
+  "z1": "27",
+  "z2": "243",
+  "y": "338",
+  "prompts": {
+   "3": "((13 + 14) × 9) + 95 =",
+   "2": "(13 + 14) × 9 ="
+  },
+  "hops": [
+   [
+    "13 + 14 =",
+    "27"
+   ],
+   [
+    "27 × 9 =",
+    "243"
+   ],
+   [
+    "243 + 95 =",
+    "338"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-6-7-99",
+  "a": 10,
+  "b": 6,
+  "c": 7,
+  "d": 99,
+  "z1": "16",
+  "z2": "112",
+  "y": "211",
+  "prompts": {
+   "3": "((10 + 6) × 7) + 99 =",
+   "2": "(10 + 6) × 7 ="
+  },
+  "hops": [
+   [
+    "10 + 6 =",
+    "16"
+   ],
+   [
+    "16 × 7 =",
+    "112"
+   ],
+   [
+    "112 + 99 =",
+    "211"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-2-16-8-21",
+  "a": 2,
+  "b": 16,
+  "c": 8,
+  "d": 21,
+  "z1": "18",
+  "z2": "144",
+  "y": "165",
+  "prompts": {
+   "3": "((2 + 16) × 8) + 21 =",
+   "2": "(2 + 16) × 8 ="
+  },
+  "hops": [
+   [
+    "2 + 16 =",
+    "18"
+   ],
+   [
+    "18 × 8 =",
+    "144"
+   ],
+   [
+    "144 + 21 =",
+    "165"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-25-3-80",
+  "a": 12,
+  "b": 25,
+  "c": 3,
+  "d": 80,
+  "z1": "37",
+  "z2": "111",
+  "y": "191",
+  "prompts": {
+   "3": "((12 + 25) × 3) + 80 =",
+   "2": "(12 + 25) × 3 ="
+  },
+  "hops": [
+   [
+    "12 + 25 =",
+    "37"
+   ],
+   [
+    "37 × 3 =",
+    "111"
+   ],
+   [
+    "111 + 80 =",
+    "191"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-6-4-72",
+  "a": 10,
+  "b": 6,
+  "c": 4,
+  "d": 72,
+  "z1": "16",
+  "z2": "64",
+  "y": "136",
+  "prompts": {
+   "3": "((10 + 6) × 4) + 72 =",
+   "2": "(10 + 6) × 4 ="
+  },
+  "hops": [
+   [
+    "10 + 6 =",
+    "16"
+   ],
+   [
+    "16 × 4 =",
+    "64"
+   ],
+   [
+    "64 + 72 =",
+    "136"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-13-21-5-97",
+  "a": 13,
+  "b": 21,
+  "c": 5,
+  "d": 97,
+  "z1": "34",
+  "z2": "170",
+  "y": "267",
+  "prompts": {
+   "3": "((13 + 21) × 5) + 97 =",
+   "2": "(13 + 21) × 5 ="
+  },
+  "hops": [
+   [
+    "13 + 21 =",
+    "34"
+   ],
+   [
+    "34 × 5 =",
+    "170"
+   ],
+   [
+    "170 + 97 =",
+    "267"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-13-20-8-90",
+  "a": 13,
+  "b": 20,
+  "c": 8,
+  "d": 90,
+  "z1": "33",
+  "z2": "264",
+  "y": "354",
+  "prompts": {
+   "3": "((13 + 20) × 8) + 90 =",
+   "2": "(13 + 20) × 8 ="
+  },
+  "hops": [
+   [
+    "13 + 20 =",
+    "33"
+   ],
+   [
+    "33 × 8 =",
+    "264"
+   ],
+   [
+    "264 + 90 =",
+    "354"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-6-24-5-60",
+  "a": 6,
+  "b": 24,
+  "c": 5,
+  "d": 60,
+  "z1": "30",
+  "z2": "150",
+  "y": "210",
+  "prompts": {
+   "3": "((6 + 24) × 5) + 60 =",
+   "2": "(6 + 24) × 5 ="
+  },
+  "hops": [
+   [
+    "6 + 24 =",
+    "30"
+   ],
+   [
+    "30 × 5 =",
+    "150"
+   ],
+   [
+    "150 + 60 =",
+    "210"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-25-15-9-94",
+  "a": 25,
+  "b": 15,
+  "c": 9,
+  "d": 94,
+  "z1": "40",
+  "z2": "360",
+  "y": "454",
+  "prompts": {
+   "3": "((25 + 15) × 9) + 94 =",
+   "2": "(25 + 15) × 9 ="
+  },
+  "hops": [
+   [
+    "25 + 15 =",
+    "40"
+   ],
+   [
+    "40 × 9 =",
+    "360"
+   ],
+   [
+    "360 + 94 =",
+    "454"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-4-2-7-35",
+  "a": 4,
+  "b": 2,
+  "c": 7,
+  "d": 35,
+  "z1": "6",
+  "z2": "42",
+  "y": "77",
+  "prompts": {
+   "3": "((4 + 2) × 7) + 35 =",
+   "2": "(4 + 2) × 7 ="
+  },
+  "hops": [
+   [
+    "4 + 2 =",
+    "6"
+   ],
+   [
+    "6 × 7 =",
+    "42"
+   ],
+   [
+    "42 + 35 =",
+    "77"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-24-12-4-41",
+  "a": 24,
+  "b": 12,
+  "c": 4,
+  "d": 41,
+  "z1": "36",
+  "z2": "144",
+  "y": "185",
+  "prompts": {
+   "3": "((24 + 12) × 4) + 41 =",
+   "2": "(24 + 12) × 4 ="
+  },
+  "hops": [
+   [
+    "24 + 12 =",
+    "36"
+   ],
+   [
+    "36 × 4 =",
+    "144"
+   ],
+   [
+    "144 + 41 =",
+    "185"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-9-22-6-59",
+  "a": 9,
+  "b": 22,
+  "c": 6,
+  "d": 59,
+  "z1": "31",
+  "z2": "186",
+  "y": "245",
+  "prompts": {
+   "3": "((9 + 22) × 6) + 59 =",
+   "2": "(9 + 22) × 6 ="
+  },
+  "hops": [
+   [
+    "9 + 22 =",
+    "31"
+   ],
+   [
+    "31 × 6 =",
+    "186"
+   ],
+   [
+    "186 + 59 =",
+    "245"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-24-23-7-64",
+  "a": 24,
+  "b": 23,
+  "c": 7,
+  "d": 64,
+  "z1": "47",
+  "z2": "329",
+  "y": "393",
+  "prompts": {
+   "3": "((24 + 23) × 7) + 64 =",
+   "2": "(24 + 23) × 7 ="
+  },
+  "hops": [
+   [
+    "24 + 23 =",
+    "47"
+   ],
+   [
+    "47 × 7 =",
+    "329"
+   ],
+   [
+    "329 + 64 =",
+    "393"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-14-9-83",
+  "a": 3,
+  "b": 14,
+  "c": 9,
+  "d": 83,
+  "z1": "17",
+  "z2": "153",
+  "y": "236",
+  "prompts": {
+   "3": "((3 + 14) × 9) + 83 =",
+   "2": "(3 + 14) × 9 ="
+  },
+  "hops": [
+   [
+    "3 + 14 =",
+    "17"
+   ],
+   [
+    "17 × 9 =",
+    "153"
+   ],
+   [
+    "153 + 83 =",
+    "236"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-15-26-8-16",
+  "a": 15,
+  "b": 26,
+  "c": 8,
+  "d": 16,
+  "z1": "41",
+  "z2": "328",
+  "y": "344",
+  "prompts": {
+   "3": "((15 + 26) × 8) + 16 =",
+   "2": "(15 + 26) × 8 ="
+  },
+  "hops": [
+   [
+    "15 + 26 =",
+    "41"
+   ],
+   [
+    "41 × 8 =",
+    "328"
+   ],
+   [
+    "328 + 16 =",
+    "344"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-7-16-3-44",
+  "a": 7,
+  "b": 16,
+  "c": 3,
+  "d": 44,
+  "z1": "23",
+  "z2": "69",
+  "y": "113",
+  "prompts": {
+   "3": "((7 + 16) × 3) + 44 =",
+   "2": "(7 + 16) × 3 ="
+  },
+  "hops": [
+   [
+    "7 + 16 =",
+    "23"
+   ],
+   [
+    "23 × 3 =",
+    "69"
+   ],
+   [
+    "69 + 44 =",
+    "113"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-24-7-6-78",
+  "a": 24,
+  "b": 7,
+  "c": 6,
+  "d": 78,
+  "z1": "31",
+  "z2": "186",
+  "y": "264",
+  "prompts": {
+   "3": "((24 + 7) × 6) + 78 =",
+   "2": "(24 + 7) × 6 ="
+  },
+  "hops": [
+   [
+    "24 + 7 =",
+    "31"
+   ],
+   [
+    "31 × 6 =",
+    "186"
+   ],
+   [
+    "186 + 78 =",
+    "264"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-19-7-11",
+  "a": 17,
+  "b": 19,
+  "c": 7,
+  "d": 11,
+  "z1": "36",
+  "z2": "252",
+  "y": "263",
+  "prompts": {
+   "3": "((17 + 19) × 7) + 11 =",
+   "2": "(17 + 19) × 7 ="
+  },
+  "hops": [
+   [
+    "17 + 19 =",
+    "36"
+   ],
+   [
+    "36 × 7 =",
+    "252"
+   ],
+   [
+    "252 + 11 =",
+    "263"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-17-5-50",
+  "a": 3,
+  "b": 17,
+  "c": 5,
+  "d": 50,
+  "z1": "20",
+  "z2": "100",
+  "y": "150",
+  "prompts": {
+   "3": "((3 + 17) × 5) + 50 =",
+   "2": "(3 + 17) × 5 ="
+  },
+  "hops": [
+   [
+    "3 + 17 =",
+    "20"
+   ],
+   [
+    "20 × 5 =",
+    "100"
+   ],
+   [
+    "100 + 50 =",
+    "150"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-16-3-64",
+  "a": 28,
+  "b": 16,
+  "c": 3,
+  "d": 64,
+  "z1": "44",
+  "z2": "132",
+  "y": "196",
+  "prompts": {
+   "3": "((28 + 16) × 3) + 64 =",
+   "2": "(28 + 16) × 3 ="
+  },
+  "hops": [
+   [
+    "28 + 16 =",
+    "44"
+   ],
+   [
+    "44 × 3 =",
+    "132"
+   ],
+   [
+    "132 + 64 =",
+    "196"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-19-8-21",
+  "a": 8,
+  "b": 19,
+  "c": 8,
+  "d": 21,
+  "z1": "27",
+  "z2": "216",
+  "y": "237",
+  "prompts": {
+   "3": "((8 + 19) × 8) + 21 =",
+   "2": "(8 + 19) × 8 ="
+  },
+  "hops": [
+   [
+    "8 + 19 =",
+    "27"
+   ],
+   [
+    "27 × 8 =",
+    "216"
+   ],
+   [
+    "216 + 21 =",
+    "237"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-25-4-12",
+  "a": 28,
+  "b": 25,
+  "c": 4,
+  "d": 12,
+  "z1": "53",
+  "z2": "212",
+  "y": "224",
+  "prompts": {
+   "3": "((28 + 25) × 4) + 12 =",
+   "2": "(28 + 25) × 4 ="
+  },
+  "hops": [
+   [
+    "28 + 25 =",
+    "53"
+   ],
+   [
+    "53 × 4 =",
+    "212"
+   ],
+   [
+    "212 + 12 =",
+    "224"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-14-23-6-51",
+  "a": 14,
+  "b": 23,
+  "c": 6,
+  "d": 51,
+  "z1": "37",
+  "z2": "222",
+  "y": "273",
+  "prompts": {
+   "3": "((14 + 23) × 6) + 51 =",
+   "2": "(14 + 23) × 6 ="
+  },
+  "hops": [
+   [
+    "14 + 23 =",
+    "37"
+   ],
+   [
+    "37 × 6 =",
+    "222"
+   ],
+   [
+    "222 + 51 =",
+    "273"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-2-8-3-11",
+  "a": 2,
+  "b": 8,
+  "c": 3,
+  "d": 11,
+  "z1": "10",
+  "z2": "30",
+  "y": "41",
+  "prompts": {
+   "3": "((2 + 8) × 3) + 11 =",
+   "2": "(2 + 8) × 3 ="
+  },
+  "hops": [
+   [
+    "2 + 8 =",
+    "10"
+   ],
+   [
+    "10 × 3 =",
+    "30"
+   ],
+   [
+    "30 + 11 =",
+    "41"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-23-7-89",
+  "a": 28,
+  "b": 23,
+  "c": 7,
+  "d": 89,
+  "z1": "51",
+  "z2": "357",
+  "y": "446",
+  "prompts": {
+   "3": "((28 + 23) × 7) + 89 =",
+   "2": "(28 + 23) × 7 ="
+  },
+  "hops": [
+   [
+    "28 + 23 =",
+    "51"
+   ],
+   [
+    "51 × 7 =",
+    "357"
+   ],
+   [
+    "357 + 89 =",
+    "446"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-8-3-88",
+  "a": 5,
+  "b": 8,
+  "c": 3,
+  "d": 88,
+  "z1": "13",
+  "z2": "39",
+  "y": "127",
+  "prompts": {
+   "3": "((5 + 8) × 3) + 88 =",
+   "2": "(5 + 8) × 3 ="
+  },
+  "hops": [
+   [
+    "5 + 8 =",
+    "13"
+   ],
+   [
+    "13 × 3 =",
+    "39"
+   ],
+   [
+    "39 + 88 =",
+    "127"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-22-8-9-49",
+  "a": 22,
+  "b": 8,
+  "c": 9,
+  "d": 49,
+  "z1": "30",
+  "z2": "270",
+  "y": "319",
+  "prompts": {
+   "3": "((22 + 8) × 9) + 49 =",
+   "2": "(22 + 8) × 9 ="
+  },
+  "hops": [
+   [
+    "22 + 8 =",
+    "30"
+   ],
+   [
+    "30 × 9 =",
+    "270"
+   ],
+   [
+    "270 + 49 =",
+    "319"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-24-4-23",
+  "a": 10,
+  "b": 24,
+  "c": 4,
+  "d": 23,
+  "z1": "34",
+  "z2": "136",
+  "y": "159",
+  "prompts": {
+   "3": "((10 + 24) × 4) + 23 =",
+   "2": "(10 + 24) × 4 ="
+  },
+  "hops": [
+   [
+    "10 + 24 =",
+    "34"
+   ],
+   [
+    "34 × 4 =",
+    "136"
+   ],
+   [
+    "136 + 23 =",
+    "159"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-29-6-91",
+  "a": 17,
+  "b": 29,
+  "c": 6,
+  "d": 91,
+  "z1": "46",
+  "z2": "276",
+  "y": "367",
+  "prompts": {
+   "3": "((17 + 29) × 6) + 91 =",
+   "2": "(17 + 29) × 6 ="
+  },
+  "hops": [
+   [
+    "17 + 29 =",
+    "46"
+   ],
+   [
+    "46 × 6 =",
+    "276"
+   ],
+   [
+    "276 + 91 =",
+    "367"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-4-2-5-68",
+  "a": 4,
+  "b": 2,
+  "c": 5,
+  "d": 68,
+  "z1": "6",
+  "z2": "30",
+  "y": "98",
+  "prompts": {
+   "3": "((4 + 2) × 5) + 68 =",
+   "2": "(4 + 2) × 5 ="
+  },
+  "hops": [
+   [
+    "4 + 2 =",
+    "6"
+   ],
+   [
+    "6 × 5 =",
+    "30"
+   ],
+   [
+    "30 + 68 =",
+    "98"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-27-27-3-43",
+  "a": 27,
+  "b": 27,
+  "c": 3,
+  "d": 43,
+  "z1": "54",
+  "z2": "162",
+  "y": "205",
+  "prompts": {
+   "3": "((27 + 27) × 3) + 43 =",
+   "2": "(27 + 27) × 3 ="
+  },
+  "hops": [
+   [
+    "27 + 27 =",
+    "54"
+   ],
+   [
+    "54 × 3 =",
+    "162"
+   ],
+   [
+    "162 + 43 =",
+    "205"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-6-22-7-94",
+  "a": 6,
+  "b": 22,
+  "c": 7,
+  "d": 94,
+  "z1": "28",
+  "z2": "196",
+  "y": "290",
+  "prompts": {
+   "3": "((6 + 22) × 7) + 94 =",
+   "2": "(6 + 22) × 7 ="
+  },
+  "hops": [
+   [
+    "6 + 22 =",
+    "28"
+   ],
+   [
+    "28 × 7 =",
+    "196"
+   ],
+   [
+    "196 + 94 =",
+    "290"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-22-13-3-30",
+  "a": 22,
+  "b": 13,
+  "c": 3,
+  "d": 30,
+  "z1": "35",
+  "z2": "105",
+  "y": "135",
+  "prompts": {
+   "3": "((22 + 13) × 3) + 30 =",
+   "2": "(22 + 13) × 3 ="
+  },
+  "hops": [
+   [
+    "22 + 13 =",
+    "35"
+   ],
+   [
+    "35 × 3 =",
+    "105"
+   ],
+   [
+    "105 + 30 =",
+    "135"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-29-3-16",
+  "a": 10,
+  "b": 29,
+  "c": 3,
+  "d": 16,
+  "z1": "39",
+  "z2": "117",
+  "y": "133",
+  "prompts": {
+   "3": "((10 + 29) × 3) + 16 =",
+   "2": "(10 + 29) × 3 ="
+  },
+  "hops": [
+   [
+    "10 + 29 =",
+    "39"
+   ],
+   [
+    "39 × 3 =",
+    "117"
+   ],
+   [
+    "117 + 16 =",
+    "133"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-8-8-44",
+  "a": 3,
+  "b": 8,
+  "c": 8,
+  "d": 44,
+  "z1": "11",
+  "z2": "88",
+  "y": "132",
+  "prompts": {
+   "3": "((3 + 8) × 8) + 44 =",
+   "2": "(3 + 8) × 8 ="
+  },
+  "hops": [
+   [
+    "3 + 8 =",
+    "11"
+   ],
+   [
+    "11 × 8 =",
+    "88"
+   ],
+   [
+    "88 + 44 =",
+    "132"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-12-5-83",
+  "a": 19,
+  "b": 12,
+  "c": 5,
+  "d": 83,
+  "z1": "31",
+  "z2": "155",
+  "y": "238",
+  "prompts": {
+   "3": "((19 + 12) × 5) + 83 =",
+   "2": "(19 + 12) × 5 ="
+  },
+  "hops": [
+   [
+    "19 + 12 =",
+    "31"
+   ],
+   [
+    "31 × 5 =",
+    "155"
+   ],
+   [
+    "155 + 83 =",
+    "238"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-3-9-88",
+  "a": 29,
+  "b": 3,
+  "c": 9,
+  "d": 88,
+  "z1": "32",
+  "z2": "288",
+  "y": "376",
+  "prompts": {
+   "3": "((29 + 3) × 9) + 88 =",
+   "2": "(29 + 3) × 9 ="
+  },
+  "hops": [
+   [
+    "29 + 3 =",
+    "32"
+   ],
+   [
+    "32 × 9 =",
+    "288"
+   ],
+   [
+    "288 + 88 =",
+    "376"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-22-17-8-93",
+  "a": 22,
+  "b": 17,
+  "c": 8,
+  "d": 93,
+  "z1": "39",
+  "z2": "312",
+  "y": "405",
+  "prompts": {
+   "3": "((22 + 17) × 8) + 93 =",
+   "2": "(22 + 17) × 8 ="
+  },
+  "hops": [
+   [
+    "22 + 17 =",
+    "39"
+   ],
+   [
+    "39 × 8 =",
+    "312"
+   ],
+   [
+    "312 + 93 =",
+    "405"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-16-22-6-58",
+  "a": 16,
+  "b": 22,
+  "c": 6,
+  "d": 58,
+  "z1": "38",
+  "z2": "228",
+  "y": "286",
+  "prompts": {
+   "3": "((16 + 22) × 6) + 58 =",
+   "2": "(16 + 22) × 6 ="
+  },
+  "hops": [
+   [
+    "16 + 22 =",
+    "38"
+   ],
+   [
+    "38 × 6 =",
+    "228"
+   ],
+   [
+    "228 + 58 =",
+    "286"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-29-19-4-37",
+  "a": 29,
+  "b": 19,
+  "c": 4,
+  "d": 37,
+  "z1": "48",
+  "z2": "192",
+  "y": "229",
+  "prompts": {
+   "3": "((29 + 19) × 4) + 37 =",
+   "2": "(29 + 19) × 4 ="
+  },
+  "hops": [
+   [
+    "29 + 19 =",
+    "48"
+   ],
+   [
+    "48 × 4 =",
+    "192"
+   ],
+   [
+    "192 + 37 =",
+    "229"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-14-20-5-12",
+  "a": 14,
+  "b": 20,
+  "c": 5,
+  "d": 12,
+  "z1": "34",
+  "z2": "170",
+  "y": "182",
+  "prompts": {
+   "3": "((14 + 20) × 5) + 12 =",
+   "2": "(14 + 20) × 5 ="
+  },
+  "hops": [
+   [
+    "14 + 20 =",
+    "34"
+   ],
+   [
+    "34 × 5 =",
+    "170"
+   ],
+   [
+    "170 + 12 =",
+    "182"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-6-6-5-53",
+  "a": 6,
+  "b": 6,
+  "c": 5,
+  "d": 53,
+  "z1": "12",
+  "z2": "60",
+  "y": "113",
+  "prompts": {
+   "3": "((6 + 6) × 5) + 53 =",
+   "2": "(6 + 6) × 5 ="
+  },
+  "hops": [
+   [
+    "6 + 6 =",
+    "12"
+   ],
+   [
+    "12 × 5 =",
+    "60"
+   ],
+   [
+    "60 + 53 =",
+    "113"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-27-5-22",
+  "a": 12,
+  "b": 27,
+  "c": 5,
+  "d": 22,
+  "z1": "39",
+  "z2": "195",
+  "y": "217",
+  "prompts": {
+   "3": "((12 + 27) × 5) + 22 =",
+   "2": "(12 + 27) × 5 ="
+  },
+  "hops": [
+   [
+    "12 + 27 =",
+    "39"
+   ],
+   [
+    "39 × 5 =",
+    "195"
+   ],
+   [
+    "195 + 22 =",
+    "217"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-26-7-15",
+  "a": 12,
+  "b": 26,
+  "c": 7,
+  "d": 15,
+  "z1": "38",
+  "z2": "266",
+  "y": "281",
+  "prompts": {
+   "3": "((12 + 26) × 7) + 15 =",
+   "2": "(12 + 26) × 7 ="
+  },
+  "hops": [
+   [
+    "12 + 26 =",
+    "38"
+   ],
+   [
+    "38 × 7 =",
+    "266"
+   ],
+   [
+    "266 + 15 =",
+    "281"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-3-10-4-30",
+  "a": 3,
+  "b": 10,
+  "c": 4,
+  "d": 30,
+  "z1": "13",
+  "z2": "52",
+  "y": "82",
+  "prompts": {
+   "3": "((3 + 10) × 4) + 30 =",
+   "2": "(3 + 10) × 4 ="
+  },
+  "hops": [
+   [
+    "3 + 10 =",
+    "13"
+   ],
+   [
+    "13 × 4 =",
+    "52"
+   ],
+   [
+    "52 + 30 =",
+    "82"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-20-11-5-61",
+  "a": 20,
+  "b": 11,
+  "c": 5,
+  "d": 61,
+  "z1": "31",
+  "z2": "155",
+  "y": "216",
+  "prompts": {
+   "3": "((20 + 11) × 5) + 61 =",
+   "2": "(20 + 11) × 5 ="
+  },
+  "hops": [
+   [
+    "20 + 11 =",
+    "31"
+   ],
+   [
+    "31 × 5 =",
+    "155"
+   ],
+   [
+    "155 + 61 =",
+    "216"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-25-4-17",
+  "a": 17,
+  "b": 25,
+  "c": 4,
+  "d": 17,
+  "z1": "42",
+  "z2": "168",
+  "y": "185",
+  "prompts": {
+   "3": "((17 + 25) × 4) + 17 =",
+   "2": "(17 + 25) × 4 ="
+  },
+  "hops": [
+   [
+    "17 + 25 =",
+    "42"
+   ],
+   [
+    "42 × 4 =",
+    "168"
+   ],
+   [
+    "168 + 17 =",
+    "185"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-11-7-9-77",
+  "a": 11,
+  "b": 7,
+  "c": 9,
+  "d": 77,
+  "z1": "18",
+  "z2": "162",
+  "y": "239",
+  "prompts": {
+   "3": "((11 + 7) × 9) + 77 =",
+   "2": "(11 + 7) × 9 ="
+  },
+  "hops": [
+   [
+    "11 + 7 =",
+    "18"
+   ],
+   [
+    "18 × 9 =",
+    "162"
+   ],
+   [
+    "162 + 77 =",
+    "239"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-25-4-5-62",
+  "a": 25,
+  "b": 4,
+  "c": 5,
+  "d": 62,
+  "z1": "29",
+  "z2": "145",
+  "y": "207",
+  "prompts": {
+   "3": "((25 + 4) × 5) + 62 =",
+   "2": "(25 + 4) × 5 ="
+  },
+  "hops": [
+   [
+    "25 + 4 =",
+    "29"
+   ],
+   [
+    "29 × 5 =",
+    "145"
+   ],
+   [
+    "145 + 62 =",
+    "207"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-12-5-64",
+  "a": 28,
+  "b": 12,
+  "c": 5,
+  "d": 64,
+  "z1": "40",
+  "z2": "200",
+  "y": "264",
+  "prompts": {
+   "3": "((28 + 12) × 5) + 64 =",
+   "2": "(28 + 12) × 5 ="
+  },
+  "hops": [
+   [
+    "28 + 12 =",
+    "40"
+   ],
+   [
+    "40 × 5 =",
+    "200"
+   ],
+   [
+    "200 + 64 =",
+    "264"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-5-7-72",
+  "a": 5,
+  "b": 5,
+  "c": 7,
+  "d": 72,
+  "z1": "10",
+  "z2": "70",
+  "y": "142",
+  "prompts": {
+   "3": "((5 + 5) × 7) + 72 =",
+   "2": "(5 + 5) × 7 ="
+  },
+  "hops": [
+   [
+    "5 + 5 =",
+    "10"
+   ],
+   [
+    "10 × 7 =",
+    "70"
+   ],
+   [
+    "70 + 72 =",
+    "142"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-12-9-54",
+  "a": 17,
+  "b": 12,
+  "c": 9,
+  "d": 54,
+  "z1": "29",
+  "z2": "261",
+  "y": "315",
+  "prompts": {
+   "3": "((17 + 12) × 9) + 54 =",
+   "2": "(17 + 12) × 9 ="
+  },
+  "hops": [
+   [
+    "17 + 12 =",
+    "29"
+   ],
+   [
+    "29 × 9 =",
+    "261"
+   ],
+   [
+    "261 + 54 =",
+    "315"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-17-3-74",
+  "a": 5,
+  "b": 17,
+  "c": 3,
+  "d": 74,
+  "z1": "22",
+  "z2": "66",
+  "y": "140",
+  "prompts": {
+   "3": "((5 + 17) × 3) + 74 =",
+   "2": "(5 + 17) × 3 ="
+  },
+  "hops": [
+   [
+    "5 + 17 =",
+    "22"
+   ],
+   [
+    "22 × 3 =",
+    "66"
+   ],
+   [
+    "66 + 74 =",
+    "140"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-15-3-5-53",
+  "a": 15,
+  "b": 3,
+  "c": 5,
+  "d": 53,
+  "z1": "18",
+  "z2": "90",
+  "y": "143",
+  "prompts": {
+   "3": "((15 + 3) × 5) + 53 =",
+   "2": "(15 + 3) × 5 ="
+  },
+  "hops": [
+   [
+    "15 + 3 =",
+    "18"
+   ],
+   [
+    "18 × 5 =",
+    "90"
+   ],
+   [
+    "90 + 53 =",
+    "143"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-25-23-4-32",
+  "a": 25,
+  "b": 23,
+  "c": 4,
+  "d": 32,
+  "z1": "48",
+  "z2": "192",
+  "y": "224",
+  "prompts": {
+   "3": "((25 + 23) × 4) + 32 =",
+   "2": "(25 + 23) × 4 ="
+  },
+  "hops": [
+   [
+    "25 + 23 =",
+    "48"
+   ],
+   [
+    "48 × 4 =",
+    "192"
+   ],
+   [
+    "192 + 32 =",
+    "224"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-22-20-6-92",
+  "a": 22,
+  "b": 20,
+  "c": 6,
+  "d": 92,
+  "z1": "42",
+  "z2": "252",
+  "y": "344",
+  "prompts": {
+   "3": "((22 + 20) × 6) + 92 =",
+   "2": "(22 + 20) × 6 ="
+  },
+  "hops": [
+   [
+    "22 + 20 =",
+    "42"
+   ],
+   [
+    "42 × 6 =",
+    "252"
+   ],
+   [
+    "252 + 92 =",
+    "344"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-4-4-9-21",
+  "a": 4,
+  "b": 4,
+  "c": 9,
+  "d": 21,
+  "z1": "8",
+  "z2": "72",
+  "y": "93",
+  "prompts": {
+   "3": "((4 + 4) × 9) + 21 =",
+   "2": "(4 + 4) × 9 ="
+  },
+  "hops": [
+   [
+    "4 + 4 =",
+    "8"
+   ],
+   [
+    "8 × 9 =",
+    "72"
+   ],
+   [
+    "72 + 21 =",
+    "93"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-25-4-18",
+  "a": 8,
+  "b": 25,
+  "c": 4,
+  "d": 18,
+  "z1": "33",
+  "z2": "132",
+  "y": "150",
+  "prompts": {
+   "3": "((8 + 25) × 4) + 18 =",
+   "2": "(8 + 25) × 4 ="
+  },
+  "hops": [
+   [
+    "8 + 25 =",
+    "33"
+   ],
+   [
+    "33 × 4 =",
+    "132"
+   ],
+   [
+    "132 + 18 =",
+    "150"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-14-2-3-61",
+  "a": 14,
+  "b": 2,
+  "c": 3,
+  "d": 61,
+  "z1": "16",
+  "z2": "48",
+  "y": "109",
+  "prompts": {
+   "3": "((14 + 2) × 3) + 61 =",
+   "2": "(14 + 2) × 3 ="
+  },
+  "hops": [
+   [
+    "14 + 2 =",
+    "16"
+   ],
+   [
+    "16 × 3 =",
+    "48"
+   ],
+   [
+    "48 + 61 =",
+    "109"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-18-5-68",
+  "a": 19,
+  "b": 18,
+  "c": 5,
+  "d": 68,
+  "z1": "37",
+  "z2": "185",
+  "y": "253",
+  "prompts": {
+   "3": "((19 + 18) × 5) + 68 =",
+   "2": "(19 + 18) × 5 ="
+  },
+  "hops": [
+   [
+    "19 + 18 =",
+    "37"
+   ],
+   [
+    "37 × 5 =",
+    "185"
+   ],
+   [
+    "185 + 68 =",
+    "253"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-17-27-7-97",
+  "a": 17,
+  "b": 27,
+  "c": 7,
+  "d": 97,
+  "z1": "44",
+  "z2": "308",
+  "y": "405",
+  "prompts": {
+   "3": "((17 + 27) × 7) + 97 =",
+   "2": "(17 + 27) × 7 ="
+  },
+  "hops": [
+   [
+    "17 + 27 =",
+    "44"
+   ],
+   [
+    "44 × 7 =",
+    "308"
+   ],
+   [
+    "308 + 97 =",
+    "405"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-15-3-58",
+  "a": 8,
+  "b": 15,
+  "c": 3,
+  "d": 58,
+  "z1": "23",
+  "z2": "69",
+  "y": "127",
+  "prompts": {
+   "3": "((8 + 15) × 3) + 58 =",
+   "2": "(8 + 15) × 3 ="
+  },
+  "hops": [
+   [
+    "8 + 15 =",
+    "23"
+   ],
+   [
+    "23 × 3 =",
+    "69"
+   ],
+   [
+    "69 + 58 =",
+    "127"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-9-10-7-32",
+  "a": 9,
+  "b": 10,
+  "c": 7,
+  "d": 32,
+  "z1": "19",
+  "z2": "133",
+  "y": "165",
+  "prompts": {
+   "3": "((9 + 10) × 7) + 32 =",
+   "2": "(9 + 10) × 7 ="
+  },
+  "hops": [
+   [
+    "9 + 10 =",
+    "19"
+   ],
+   [
+    "19 × 7 =",
+    "133"
+   ],
+   [
+    "133 + 32 =",
+    "165"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-15-8-5-25",
+  "a": 15,
+  "b": 8,
+  "c": 5,
+  "d": 25,
+  "z1": "23",
+  "z2": "115",
+  "y": "140",
+  "prompts": {
+   "3": "((15 + 8) × 5) + 25 =",
+   "2": "(15 + 8) × 5 ="
+  },
+  "hops": [
+   [
+    "15 + 8 =",
+    "23"
+   ],
+   [
+    "23 × 5 =",
+    "115"
+   ],
+   [
+    "115 + 25 =",
+    "140"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-4-28-9-14",
+  "a": 4,
+  "b": 28,
+  "c": 9,
+  "d": 14,
+  "z1": "32",
+  "z2": "288",
+  "y": "302",
+  "prompts": {
+   "3": "((4 + 28) × 9) + 14 =",
+   "2": "(4 + 28) × 9 ="
+  },
+  "hops": [
+   [
+    "4 + 28 =",
+    "32"
+   ],
+   [
+    "32 × 9 =",
+    "288"
+   ],
+   [
+    "288 + 14 =",
+    "302"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-18-16-9-97",
+  "a": 18,
+  "b": 16,
+  "c": 9,
+  "d": 97,
+  "z1": "34",
+  "z2": "306",
+  "y": "403",
+  "prompts": {
+   "3": "((18 + 16) × 9) + 97 =",
+   "2": "(18 + 16) × 9 ="
+  },
+  "hops": [
+   [
+    "18 + 16 =",
+    "34"
+   ],
+   [
+    "34 × 9 =",
+    "306"
+   ],
+   [
+    "306 + 97 =",
+    "403"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-8-5-6-61",
+  "a": 8,
+  "b": 5,
+  "c": 6,
+  "d": 61,
+  "z1": "13",
+  "z2": "78",
+  "y": "139",
+  "prompts": {
+   "3": "((8 + 5) × 6) + 61 =",
+   "2": "(8 + 5) × 6 ="
+  },
+  "hops": [
+   [
+    "8 + 5 =",
+    "13"
+   ],
+   [
+    "13 × 6 =",
+    "78"
+   ],
+   [
+    "78 + 61 =",
+    "139"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-10-8-8-16",
+  "a": 10,
+  "b": 8,
+  "c": 8,
+  "d": 16,
+  "z1": "18",
+  "z2": "144",
+  "y": "160",
+  "prompts": {
+   "3": "((10 + 8) × 8) + 16 =",
+   "2": "(10 + 8) × 8 ="
+  },
+  "hops": [
+   [
+    "10 + 8 =",
+    "18"
+   ],
+   [
+    "18 × 8 =",
+    "144"
+   ],
+   [
+    "144 + 16 =",
+    "160"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-27-8-7-29",
+  "a": 27,
+  "b": 8,
+  "c": 7,
+  "d": 29,
+  "z1": "35",
+  "z2": "245",
+  "y": "274",
+  "prompts": {
+   "3": "((27 + 8) × 7) + 29 =",
+   "2": "(27 + 8) × 7 ="
+  },
+  "hops": [
+   [
+    "27 + 8 =",
+    "35"
+   ],
+   [
+    "35 × 7 =",
+    "245"
+   ],
+   [
+    "245 + 29 =",
+    "274"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-8-6-59",
+  "a": 5,
+  "b": 8,
+  "c": 6,
+  "d": 59,
+  "z1": "13",
+  "z2": "78",
+  "y": "137",
+  "prompts": {
+   "3": "((5 + 8) × 6) + 59 =",
+   "2": "(5 + 8) × 6 ="
+  },
+  "hops": [
+   [
+    "5 + 8 =",
+    "13"
+   ],
+   [
+    "13 × 6 =",
+    "78"
+   ],
+   [
+    "78 + 59 =",
+    "137"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-13-19-9-30",
+  "a": 13,
+  "b": 19,
+  "c": 9,
+  "d": 30,
+  "z1": "32",
+  "z2": "288",
+  "y": "318",
+  "prompts": {
+   "3": "((13 + 19) × 9) + 30 =",
+   "2": "(13 + 19) × 9 ="
+  },
+  "hops": [
+   [
+    "13 + 19 =",
+    "32"
+   ],
+   [
+    "32 × 9 =",
+    "288"
+   ],
+   [
+    "288 + 30 =",
+    "318"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-5-21-6-29",
+  "a": 5,
+  "b": 21,
+  "c": 6,
+  "d": 29,
+  "z1": "26",
+  "z2": "156",
+  "y": "185",
+  "prompts": {
+   "3": "((5 + 21) × 6) + 29 =",
+   "2": "(5 + 21) × 6 ="
+  },
+  "hops": [
+   [
+    "5 + 21 =",
+    "26"
+   ],
+   [
+    "26 × 6 =",
+    "156"
+   ],
+   [
+    "156 + 29 =",
+    "185"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-20-14-8-98",
+  "a": 20,
+  "b": 14,
+  "c": 8,
+  "d": 98,
+  "z1": "34",
+  "z2": "272",
+  "y": "370",
+  "prompts": {
+   "3": "((20 + 14) × 8) + 98 =",
+   "2": "(20 + 14) × 8 ="
+  },
+  "hops": [
+   [
+    "20 + 14 =",
+    "34"
+   ],
+   [
+    "34 × 8 =",
+    "272"
+   ],
+   [
+    "272 + 98 =",
+    "370"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-15-18-6-97",
+  "a": 15,
+  "b": 18,
+  "c": 6,
+  "d": 97,
+  "z1": "33",
+  "z2": "198",
+  "y": "295",
+  "prompts": {
+   "3": "((15 + 18) × 6) + 97 =",
+   "2": "(15 + 18) × 6 ="
+  },
+  "hops": [
+   [
+    "15 + 18 =",
+    "33"
+   ],
+   [
+    "33 × 6 =",
+    "198"
+   ],
+   [
+    "198 + 97 =",
+    "295"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-28-6-74",
+  "a": 12,
+  "b": 28,
+  "c": 6,
+  "d": 74,
+  "z1": "40",
+  "z2": "240",
+  "y": "314",
+  "prompts": {
+   "3": "((12 + 28) × 6) + 74 =",
+   "2": "(12 + 28) × 6 ="
+  },
+  "hops": [
+   [
+    "12 + 28 =",
+    "40"
+   ],
+   [
+    "40 × 6 =",
+    "240"
+   ],
+   [
+    "240 + 74 =",
+    "314"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-22-23-9-36",
+  "a": 22,
+  "b": 23,
+  "c": 9,
+  "d": 36,
+  "z1": "45",
+  "z2": "405",
+  "y": "441",
+  "prompts": {
+   "3": "((22 + 23) × 9) + 36 =",
+   "2": "(22 + 23) × 9 ="
+  },
+  "hops": [
+   [
+    "22 + 23 =",
+    "45"
+   ],
+   [
+    "45 × 9 =",
+    "405"
+   ],
+   [
+    "405 + 36 =",
+    "441"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-19-21-4-12",
+  "a": 19,
+  "b": 21,
+  "c": 4,
+  "d": 12,
+  "z1": "40",
+  "z2": "160",
+  "y": "172",
+  "prompts": {
+   "3": "((19 + 21) × 4) + 12 =",
+   "2": "(19 + 21) × 4 ="
+  },
+  "hops": [
+   [
+    "19 + 21 =",
+    "40"
+   ],
+   [
+    "40 × 4 =",
+    "160"
+   ],
+   [
+    "160 + 12 =",
+    "172"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-12-24-8-51",
+  "a": 12,
+  "b": 24,
+  "c": 8,
+  "d": 51,
+  "z1": "36",
+  "z2": "288",
+  "y": "339",
+  "prompts": {
+   "3": "((12 + 24) × 8) + 51 =",
+   "2": "(12 + 24) × 8 ="
+  },
+  "hops": [
+   [
+    "12 + 24 =",
+    "36"
+   ],
+   [
+    "36 × 8 =",
+    "288"
+   ],
+   [
+    "288 + 51 =",
+    "339"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-28-12-3-78",
+  "a": 28,
+  "b": 12,
+  "c": 3,
+  "d": 78,
+  "z1": "40",
+  "z2": "120",
+  "y": "198",
+  "prompts": {
+   "3": "((28 + 12) × 3) + 78 =",
+   "2": "(28 + 12) × 3 ="
+  },
+  "hops": [
+   [
+    "28 + 12 =",
+    "40"
+   ],
+   [
+    "40 × 3 =",
+    "120"
+   ],
+   [
+    "120 + 78 =",
+    "198"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-6-29-5-88",
+  "a": 6,
+  "b": 29,
+  "c": 5,
+  "d": 88,
+  "z1": "35",
+  "z2": "175",
+  "y": "263",
+  "prompts": {
+   "3": "((6 + 29) × 5) + 88 =",
+   "2": "(6 + 29) × 5 ="
+  },
+  "hops": [
+   [
+    "6 + 29 =",
+    "35"
+   ],
+   [
+    "35 × 5 =",
+    "175"
+   ],
+   [
+    "175 + 88 =",
+    "263"
+   ]
+  ]
+ },
+ {
+  "family": "arithmetic",
+  "name": "ari-27-6-9-59",
+  "a": 27,
+  "b": 6,
+  "c": 9,
+  "d": 59,
+  "z1": "33",
+  "z2": "297",
+  "y": "356",
+  "prompts": {
+   "3": "((27 + 6) × 9) + 59 =",
+   "2": "(27 + 6) × 9 ="
+  },
+  "hops": [
+   [
+    "27 + 6 =",
+    "33"
+   ],
+   [
+    "33 × 9 =",
+    "297"
+   ],
+   [
+    "297 + 59 =",
+    "356"
+   ]
+  ]
+ }
+]

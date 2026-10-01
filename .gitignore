@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+logs/
+*.pt
+*.ckpt.pt
+.ipynb_checkpoints/
+feasibility/env_setup.log
