@@ -49,3 +49,22 @@ All conditions prefill the assistant turn and end on `Answer:`, so the answer po
 | none | `Answer:` |
 | filler16 / filler32 | `. . . .` (n tokens) + newline + `Answer:` |
 | written | `Step: <bridge concept>` + newline + `Answer:` (ceiling and lens positive control) |
+
+## Following the 8B's J-space
+
+Steer the 3B toward the 8B's lens readout at inference (`follow_8b.py`), and train it to follow that readout with LoRA (`jdistill.py`). Results are summarised in the pilot summary doc.
+
+```bash
+# SOCRATES (Yang et al. 2024) is not in the repo; fetch it once on the login node:
+mkdir -p data/external && curl -L -o data/external/SOCRATES_v1.csv \
+  https://raw.githubusercontent.com/google-deepmind/latent-multi-hop-reasoning/main/datasets/SOCRATES_v1.csv
+
+cd feasibility && python items_known.py && cd ..            # well-known-facts riddles -> data/items_known.json
+sbatch feasibility/slurm/check_known.sbatch                  # which hops each model knows -> results/known/
+sbatch feasibility/slurm/hop_filter.sbatch                   # same for SOCRATES -> results/hop_filter/
+sbatch feasibility/slurm/follow_8b.sbatch                    # jlens riddles, all conditions
+sbatch feasibility/slurm/follow_8b.sbatch --items known --conds kl_8b kl_8b_noans kl_shuffled --strengths 0.02 --tag _known
+sbatch feasibility/slurm/jdistill.sbatch --data known --teacher_correct --tag _known
+```
+
+Results go to `results/follow_8b/`, `results/jdistill/` (LoRA weights are gitignored) and `results/known/`.

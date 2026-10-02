@@ -6,3 +6,4 @@ logs/
 *.ckpt.pt
 .ipynb_checkpoints/
 feasibility/env_setup.log
+data/external/
